@@ -889,14 +889,14 @@
       "noteName" : "B4"
     }, {
       "duration" : 299,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 B3",
+      "chordName" : "G"
+    }, {
+      "duration" : 299,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 43,
       "noteName" : "G2"
-    }, {
-      "duration" : 299,
-      "noteType" : "LEFT_HAND_CHORD",
-      "noteName" : "G3 B3 D4",
-      "chordName" : "G"
     } ]
   }, {
     "timestamp" : 10199,
@@ -907,13 +907,13 @@
       "noteValue" : 71,
       "noteName" : "B4"
     }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 B3",
+      "chordName" : "G"
+    }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 43,
       "noteName" : "G2"
-    }, {
-      "noteType" : "LEFT_HAND_CHORD",
-      "noteName" : "G3 B3 D4",
-      "chordName" : "G"
     } ]
   }, {
     "timestamp" : 10200,
@@ -983,14 +983,14 @@
       "noteName" : "B4"
     }, {
       "duration" : 299,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 B3",
+      "chordName" : "G"
+    }, {
+      "duration" : 299,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 43,
       "noteName" : "G2"
-    }, {
-      "duration" : 299,
-      "noteType" : "LEFT_HAND_CHORD",
-      "noteName" : "G3 B3 D4",
-      "chordName" : "G"
     } ]
   }, {
     "timestamp" : 11098,
@@ -1001,13 +1001,13 @@
       "noteValue" : 71,
       "noteName" : "B4"
     }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 B3",
+      "chordName" : "G"
+    }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 43,
       "noteName" : "G2"
-    }, {
-      "noteType" : "LEFT_HAND_CHORD",
-      "noteName" : "G3 B3 D4",
-      "chordName" : "G"
     } ]
   }, {
     "timestamp" : 11100,
@@ -1020,14 +1020,14 @@
       "noteName" : "C5"
     }, {
       "duration" : 299,
-      "noteType" : "LEFT_HAND_BASS",
-      "noteValue" : 48,
-      "noteName" : "C3"
-    }, {
-      "duration" : 299,
       "noteType" : "LEFT_HAND_CHORD",
       "noteName" : "G3 C4 E4",
       "chordName" : "C"
+    }, {
+      "duration" : 299,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
     } ]
   }, {
     "timestamp" : 11399,
@@ -1038,13 +1038,13 @@
       "noteValue" : 72,
       "noteName" : "C5"
     }, {
-      "noteType" : "LEFT_HAND_BASS",
-      "noteValue" : 48,
-      "noteName" : "C3"
-    }, {
       "noteType" : "LEFT_HAND_CHORD",
       "noteName" : "G3 C4 E4",
       "chordName" : "C"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
     } ]
   }, {
     "timestamp" : 11400,
@@ -1339,14 +1339,14 @@
       "noteName" : "B4"
     }, {
       "duration" : 299,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 B3",
+      "chordName" : "G"
+    }, {
+      "duration" : 299,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 43,
       "noteName" : "G2"
-    }, {
-      "duration" : 299,
-      "noteType" : "LEFT_HAND_CHORD",
-      "noteName" : "G3 B3 D4",
-      "chordName" : "G"
     } ]
   }, {
     "timestamp" : 14999,
@@ -1357,13 +1357,13 @@
       "noteValue" : 71,
       "noteName" : "B4"
     }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 B3",
+      "chordName" : "G"
+    }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 43,
       "noteName" : "G2"
-    }, {
-      "noteType" : "LEFT_HAND_CHORD",
-      "noteName" : "G3 B3 D4",
-      "chordName" : "G"
     } ]
   }, {
     "timestamp" : 15000,
@@ -1433,14 +1433,14 @@
       "noteName" : "B4"
     }, {
       "duration" : 299,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 B3",
+      "chordName" : "G"
+    }, {
+      "duration" : 299,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 43,
       "noteName" : "G2"
-    }, {
-      "duration" : 299,
-      "noteType" : "LEFT_HAND_CHORD",
-      "noteName" : "G3 B3 D4",
-      "chordName" : "G"
     } ]
   }, {
     "timestamp" : 15898,
@@ -1451,13 +1451,13 @@
       "noteValue" : 71,
       "noteName" : "B4"
     }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 B3",
+      "chordName" : "G"
+    }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 43,
       "noteName" : "G2"
-    }, {
-      "noteType" : "LEFT_HAND_CHORD",
-      "noteName" : "G3 B3 D4",
-      "chordName" : "G"
     } ]
   }, {
     "timestamp" : 15899,
@@ -1470,14 +1470,14 @@
       "noteName" : "C5"
     }, {
       "duration" : 299,
-      "noteType" : "LEFT_HAND_BASS",
-      "noteValue" : 48,
-      "noteName" : "C3"
-    }, {
-      "duration" : 299,
       "noteType" : "LEFT_HAND_CHORD",
       "noteName" : "G3 C4 E4",
       "chordName" : "C"
+    }, {
+      "duration" : 299,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
     } ]
   }, {
     "timestamp" : 16198,
@@ -1488,13 +1488,13 @@
       "noteValue" : 72,
       "noteName" : "C5"
     }, {
-      "noteType" : "LEFT_HAND_BASS",
-      "noteValue" : 48,
-      "noteName" : "C3"
-    }, {
       "noteType" : "LEFT_HAND_CHORD",
       "noteName" : "G3 C4 E4",
       "chordName" : "C"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
     } ]
   }, {
     "timestamp" : 16200,
@@ -1695,14 +1695,14 @@
       "noteName" : "A4"
     }, {
       "duration" : 599,
-      "noteType" : "LEFT_HAND_BASS",
-      "noteValue" : 45,
-      "noteName" : "A2"
-    }, {
-      "duration" : 599,
       "noteType" : "LEFT_HAND_CHORD",
       "noteName" : "A3 C4 E4",
       "chordName" : "Am"
+    }, {
+      "duration" : 599,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 45,
+      "noteName" : "A2"
     } ]
   }, {
     "timestamp" : 18899,
@@ -1713,13 +1713,13 @@
       "noteValue" : 69,
       "noteName" : "A4"
     }, {
-      "noteType" : "LEFT_HAND_BASS",
-      "noteValue" : 45,
-      "noteName" : "A2"
-    }, {
       "noteType" : "LEFT_HAND_CHORD",
       "noteName" : "A3 C4 E4",
       "chordName" : "Am"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 45,
+      "noteName" : "A2"
     } ]
   } ]
 }
