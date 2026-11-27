@@ -1,1676 +1,1293 @@
 {
-  "title": "Little Fir Tree",
-  "author": "Leonid Bekman",
-  "pngWidth": 6436,
-  "pngHeight": 525,
-  "sheetWidth": 3677,
-  "sheetHeight": 300,
-  "playHeadWidth": 18,
-  "barOffsets": [
-    19,
-    263,
-    540,
-    837,
-    1132,
-    1409,
-    1687,
-    1981,
-    2259,
-    2536,
-    2814,
-    3108,
-    3385
-  ],
-  "points": [
-    {
-      "offsetX": 167,
-      "bar": 1,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 60,
-          "noteName": "C4"
-        }
-      ]
-    },
-    {
-      "timestamp": 497,
-      "offsetX": 281,
-      "bar": 2,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 60,
-          "noteName": "C4"
-        }
-      ]
-    },
-    {
-      "timestamp": 499,
-      "offsetX": 282,
-      "bar": 2,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 996,
-      "offsetX": 345,
-      "bar": 2,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 998,
-      "offsetX": 346,
-      "bar": 2,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 1495,
-      "offsetX": 410,
-      "bar": 2,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 1497,
-      "offsetX": 411,
-      "bar": 2,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 67,
-          "noteName": "G4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 1994,
-      "offsetX": 474,
-      "bar": 2,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 67,
-          "noteName": "G4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 1996,
-      "offsetX": 475,
-      "bar": 2,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "G3 C4 E4",
-          "chordName": "C"
-        }
-      ]
-    },
-    {
-      "timestamp": 2493,
-      "offsetX": 559,
-      "bar": 3,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "G3 C4 E4",
-          "chordName": "C"
-        }
-      ]
-    },
-    {
-      "timestamp": 2495,
-      "offsetX": 560,
-      "bar": 3,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 65,
-          "noteName": "F4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 2992,
-      "offsetX": 628,
-      "bar": 3,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 65,
-          "noteName": "F4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 2994,
-      "offsetX": 629,
-      "bar": 3,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 60,
-          "noteName": "C4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 3491,
-      "offsetX": 697,
-      "bar": 3,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 60,
-          "noteName": "C4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 3493,
-      "offsetX": 698,
-      "bar": 3,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 60,
-          "noteName": "C4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 3990,
-      "offsetX": 766,
-      "bar": 3,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 60,
-          "noteName": "C4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 3992,
-      "offsetX": 767,
-      "bar": 3,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 60,
-          "noteName": "C4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 4489,
-      "offsetX": 856,
-      "bar": 4,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 60,
-          "noteName": "C4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 4491,
-      "offsetX": 857,
-      "bar": 4,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 4988,
-      "offsetX": 924,
-      "bar": 4,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 4990,
-      "offsetX": 925,
-      "bar": 4,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 5487,
-      "offsetX": 993,
-      "bar": 4,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 5489,
-      "offsetX": 994,
-      "bar": 4,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 70,
-          "noteName": "AB4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 5986,
-      "offsetX": 1061,
-      "bar": 4,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 70,
-          "noteName": "AB4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 5988,
-      "offsetX": 1062,
-      "bar": 4,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 67,
-          "noteName": "G4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "C3 E3 G3 AB3",
-          "chordName": "C7"
-        }
-      ]
-    },
-    {
-      "timestamp": 6485,
-      "offsetX": 1150,
-      "bar": 5,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 67,
-          "noteName": "G4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "C3 E3 G3 AB3",
-          "chordName": "C7"
-        }
-      ]
-    },
-    {
-      "timestamp": 6487,
-      "offsetX": 1151,
-      "bar": 5,
-      "notesOn": [
-        {
-          "duration": 1495,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 72,
-          "noteName": "C5"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 6984,
-      "offsetX": 1215,
-      "bar": 5,
-      "notesOff": [
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 6986,
-      "offsetX": 1216,
-      "bar": 5,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 7483,
-      "offsetX": 1279,
-      "bar": 5,
-      "notesOff": [
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 7485,
-      "offsetX": 1280,
-      "bar": 5,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 7982,
-      "offsetX": 1343,
-      "bar": 5,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 72,
-          "noteName": "C5"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 7984,
-      "offsetX": 1344,
-      "bar": 5,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 72,
-          "noteName": "C5"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 8481,
-      "offsetX": 1428,
-      "bar": 6,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 72,
-          "noteName": "C5"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 8483,
-      "offsetX": 1429,
-      "bar": 6,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 62,
-          "noteName": "D4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 43,
-          "noteName": "G2"
-        }
-      ]
-    },
-    {
-      "timestamp": 8980,
-      "offsetX": 1492,
-      "bar": 6,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 62,
-          "noteName": "D4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 43,
-          "noteName": "G2"
-        }
-      ]
-    },
-    {
-      "timestamp": 8982,
-      "offsetX": 1493,
-      "bar": 6,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 62,
-          "noteName": "D4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "G2 D3 AB3",
-          "chordName": "Gm"
-        }
-      ]
-    },
-    {
-      "timestamp": 9479,
-      "offsetX": 1556,
-      "bar": 6,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 62,
-          "noteName": "D4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "G2 D3 AB3",
-          "chordName": "Gm"
-        }
-      ]
-    },
-    {
-      "timestamp": 9481,
-      "offsetX": 1557,
-      "bar": 6,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 70,
-          "noteName": "AB4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 43,
-          "noteName": "G2"
-        }
-      ]
-    },
-    {
-      "timestamp": 9978,
-      "offsetX": 1620,
-      "bar": 6,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 70,
-          "noteName": "AB4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 43,
-          "noteName": "G2"
-        }
-      ]
-    },
-    {
-      "timestamp": 9980,
-      "offsetX": 1621,
-      "bar": 6,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 70,
-          "noteName": "AB4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "G2 D3 AB3",
-          "chordName": "Gm"
-        }
-      ]
-    },
-    {
-      "timestamp": 10477,
-      "offsetX": 1705,
-      "bar": 7,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 70,
-          "noteName": "AB4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "G2 D3 AB3",
-          "chordName": "Gm"
-        }
-      ]
-    },
-    {
-      "timestamp": 10479,
-      "offsetX": 1706,
-      "bar": 7,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 10976,
-      "offsetX": 1774,
-      "bar": 7,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 10978,
-      "offsetX": 1775,
-      "bar": 7,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 67,
-          "noteName": "G4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "C3 E3 G3 AB3",
-          "chordName": "C7"
-        }
-      ]
-    },
-    {
-      "timestamp": 11475,
-      "offsetX": 1842,
-      "bar": 7,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 67,
-          "noteName": "G4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "C3 E3 G3 AB3",
-          "chordName": "C7"
-        }
-      ]
-    },
-    {
-      "timestamp": 11477,
-      "offsetX": 1843,
-      "bar": 7,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 65,
-          "noteName": "F4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 11974,
-      "offsetX": 1910,
-      "bar": 7,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 65,
-          "noteName": "F4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 11976,
-      "offsetX": 1911,
-      "bar": 7,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 60,
-          "noteName": "C4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 12473,
-      "offsetX": 2000,
-      "bar": 8,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 60,
-          "noteName": "C4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 12475,
-      "offsetX": 2001,
-      "bar": 8,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 12972,
-      "offsetX": 2064,
-      "bar": 8,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 12974,
-      "offsetX": 2065,
-      "bar": 8,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 13471,
-      "offsetX": 2128,
-      "bar": 8,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 13473,
-      "offsetX": 2129,
-      "bar": 8,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 67,
-          "noteName": "G4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 13970,
-      "offsetX": 2192,
-      "bar": 8,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 67,
-          "noteName": "G4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 13972,
-      "offsetX": 2193,
-      "bar": 8,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "G3 C4 E4",
-          "chordName": "C"
-        }
-      ]
-    },
-    {
-      "timestamp": 14469,
-      "offsetX": 2277,
-      "bar": 9,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "G3 C4 E4",
-          "chordName": "C"
-        }
-      ]
-    },
-    {
-      "timestamp": 14471,
-      "offsetX": 2278,
-      "bar": 9,
-      "notesOn": [
-        {
-          "duration": 1495,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 65,
-          "noteName": "F4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 14968,
-      "offsetX": 2341,
-      "bar": 9,
-      "notesOff": [
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 14970,
-      "offsetX": 2342,
-      "bar": 9,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 15467,
-      "offsetX": 2406,
-      "bar": 9,
-      "notesOff": [
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 15469,
-      "offsetX": 2407,
-      "bar": 9,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 15966,
-      "offsetX": 2470,
-      "bar": 9,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 65,
-          "noteName": "F4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 15968,
-      "offsetX": 2471,
-      "bar": 9,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 72,
-          "noteName": "C5"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 16465,
-      "offsetX": 2555,
-      "bar": 10,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 72,
-          "noteName": "C5"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 16467,
-      "offsetX": 2556,
-      "bar": 10,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 62,
-          "noteName": "D4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 43,
-          "noteName": "G2"
-        }
-      ]
-    },
-    {
-      "timestamp": 16964,
-      "offsetX": 2619,
-      "bar": 10,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 62,
-          "noteName": "D4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 43,
-          "noteName": "G2"
-        }
-      ]
-    },
-    {
-      "timestamp": 16966,
-      "offsetX": 2620,
-      "bar": 10,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 62,
-          "noteName": "D4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "G2 D3 AB3",
-          "chordName": "Gm"
-        }
-      ]
-    },
-    {
-      "timestamp": 17463,
-      "offsetX": 2683,
-      "bar": 10,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 62,
-          "noteName": "D4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "G2 D3 AB3",
-          "chordName": "Gm"
-        }
-      ]
-    },
-    {
-      "timestamp": 17465,
-      "offsetX": 2684,
-      "bar": 10,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 70,
-          "noteName": "AB4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 43,
-          "noteName": "G2"
-        }
-      ]
-    },
-    {
-      "timestamp": 17962,
-      "offsetX": 2747,
-      "bar": 10,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 70,
-          "noteName": "AB4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 43,
-          "noteName": "G2"
-        }
-      ]
-    },
-    {
-      "timestamp": 17964,
-      "offsetX": 2748,
-      "bar": 10,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 70,
-          "noteName": "AB4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "G2 D3 AB3",
-          "chordName": "Gm"
-        }
-      ]
-    },
-    {
-      "timestamp": 18461,
-      "offsetX": 2832,
-      "bar": 11,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 70,
-          "noteName": "AB4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "G2 D3 AB3",
-          "chordName": "Gm"
-        }
-      ]
-    },
-    {
-      "timestamp": 18463,
-      "offsetX": 2833,
-      "bar": 11,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 18960,
-      "offsetX": 2901,
-      "bar": 11,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 18962,
-      "offsetX": 2902,
-      "bar": 11,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 67,
-          "noteName": "G4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "C3 E3 G3 AB3",
-          "chordName": "C7"
-        }
-      ]
-    },
-    {
-      "timestamp": 19459,
-      "offsetX": 2969,
-      "bar": 11,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 67,
-          "noteName": "G4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "C3 E3 G3 AB3",
-          "chordName": "C7"
-        }
-      ]
-    },
-    {
-      "timestamp": 19461,
-      "offsetX": 2970,
-      "bar": 11,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 65,
-          "noteName": "F4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 19958,
-      "offsetX": 3037,
-      "bar": 11,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 65,
-          "noteName": "F4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 19960,
-      "offsetX": 3038,
-      "bar": 11,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 60,
-          "noteName": "C4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 20457,
-      "offsetX": 3127,
-      "bar": 12,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 60,
-          "noteName": "C4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 20459,
-      "offsetX": 3128,
-      "bar": 12,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 20956,
-      "offsetX": 3191,
-      "bar": 12,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 20958,
-      "offsetX": 3192,
-      "bar": 12,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 21455,
-      "offsetX": 3255,
-      "bar": 12,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 21457,
-      "offsetX": 3256,
-      "bar": 12,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 67,
-          "noteName": "G4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 21954,
-      "offsetX": 3319,
-      "bar": 12,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 67,
-          "noteName": "G4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 48,
-          "noteName": "C3"
-        }
-      ]
-    },
-    {
-      "timestamp": 21956,
-      "offsetX": 3320,
-      "bar": 12,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "G3 C4 E4",
-          "chordName": "C"
-        }
-      ]
-    },
-    {
-      "timestamp": 22453,
-      "offsetX": 3404,
-      "bar": 13,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 69,
-          "noteName": "A4"
-        },
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "G3 C4 E4",
-          "chordName": "C"
-        }
-      ]
-    },
-    {
-      "timestamp": 22455,
-      "offsetX": 3405,
-      "bar": 13,
-      "notesOn": [
-        {
-          "duration": 1495,
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 65,
-          "noteName": "F4"
-        },
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 22952,
-      "offsetX": 3468,
-      "bar": 13,
-      "notesOff": [
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 22954,
-      "offsetX": 3469,
-      "bar": 13,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 23451,
-      "offsetX": 3532,
-      "bar": 13,
-      "notesOff": [
-        {
-          "noteType": "LEFT_HAND_CHORD",
-          "noteName": "F3 A3 C4",
-          "chordName": "F"
-        }
-      ]
-    },
-    {
-      "timestamp": 23453,
-      "offsetX": 3533,
-      "bar": 13,
-      "notesOn": [
-        {
-          "duration": 497,
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    },
-    {
-      "timestamp": 23950,
-      "offsetX": 3667,
-      "bar": 13,
-      "notesOff": [
-        {
-          "noteType": "RIGHT_HAND_NOTE",
-          "noteValue": 65,
-          "noteName": "F4"
-        },
-        {
-          "noteType": "LEFT_HAND_BASS",
-          "noteValue": 41,
-          "noteName": "F2"
-        }
-      ]
-    }
-  ]
+  "title" : "Little Fir Tree",
+  "author" : "Leonid Bekman",
+  "pngWidth" : 4461,
+  "pngHeight" : 349,
+  "sheetWidth" : 4461,
+  "sheetHeight" : 349,
+  "playHeadWidth" : 23,
+  "selectionRanges" : [ ],
+  "barOffsets" : [ 27, 274, 621, 969, 1316, 1663, 2011, 2358, 2705, 3052, 3400, 3747, 4094 ],
+  "points" : [ {
+    "timestamp" : 0,
+    "offsetX" : 193,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    } ]
+  }, {
+    "timestamp" : 497,
+    "offsetX" : 294,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    } ]
+  }, {
+    "timestamp" : 500,
+    "offsetX" : 295,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 997,
+    "offsetX" : 376,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 1000,
+    "offsetX" : 377,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 1497,
+    "offsetX" : 458,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 1500,
+    "offsetX" : 459,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 67,
+      "noteName" : "G4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 1997,
+    "offsetX" : 540,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 67,
+      "noteName" : "G4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 2000,
+    "offsetX" : 541,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G3 C4 E4",
+      "chordName" : "C"
+    } ]
+  }, {
+    "timestamp" : 2497,
+    "offsetX" : 641,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G3 C4 E4",
+      "chordName" : "C"
+    } ]
+  }, {
+    "timestamp" : 2500,
+    "offsetX" : 642,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 65,
+      "noteName" : "F4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 2997,
+    "offsetX" : 723,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 65,
+      "noteName" : "F4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 3000,
+    "offsetX" : 724,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 3497,
+    "offsetX" : 805,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 3500,
+    "offsetX" : 806,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 3997,
+    "offsetX" : 887,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 4000,
+    "offsetX" : 888,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 4497,
+    "offsetX" : 988,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 4500,
+    "offsetX" : 989,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 4997,
+    "offsetX" : 1070,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 5000,
+    "offsetX" : 1071,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 5497,
+    "offsetX" : 1152,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 5500,
+    "offsetX" : 1153,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 70,
+      "noteName" : "AB4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 5997,
+    "offsetX" : 1234,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 70,
+      "noteName" : "AB4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 6000,
+    "offsetX" : 1235,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 67,
+      "noteName" : "G4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "C3 E3 G3 AB3",
+      "chordName" : "C7"
+    } ]
+  }, {
+    "timestamp" : 6497,
+    "offsetX" : 1336,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 67,
+      "noteName" : "G4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "C3 E3 G3 AB3",
+      "chordName" : "C7"
+    } ]
+  }, {
+    "timestamp" : 6500,
+    "offsetX" : 1337,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 1497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 6997,
+    "offsetX" : 1418,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 7000,
+    "offsetX" : 1419,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 7497,
+    "offsetX" : 1500,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 7500,
+    "offsetX" : 1501,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 7997,
+    "offsetX" : 1582,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 8000,
+    "offsetX" : 1583,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 8497,
+    "offsetX" : 1683,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 8500,
+    "offsetX" : 1684,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 62,
+      "noteName" : "D4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 43,
+      "noteName" : "G2"
+    } ]
+  }, {
+    "timestamp" : 8997,
+    "offsetX" : 1765,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 62,
+      "noteName" : "D4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 43,
+      "noteName" : "G2"
+    } ]
+  }, {
+    "timestamp" : 9000,
+    "offsetX" : 1766,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 62,
+      "noteName" : "D4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 AB3",
+      "chordName" : "Gm"
+    } ]
+  }, {
+    "timestamp" : 9497,
+    "offsetX" : 1847,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 62,
+      "noteName" : "D4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 AB3",
+      "chordName" : "Gm"
+    } ]
+  }, {
+    "timestamp" : 9500,
+    "offsetX" : 1848,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 70,
+      "noteName" : "AB4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 43,
+      "noteName" : "G2"
+    } ]
+  }, {
+    "timestamp" : 9997,
+    "offsetX" : 1929,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 70,
+      "noteName" : "AB4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 43,
+      "noteName" : "G2"
+    } ]
+  }, {
+    "timestamp" : 10000,
+    "offsetX" : 1930,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 70,
+      "noteName" : "AB4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 AB3",
+      "chordName" : "Gm"
+    } ]
+  }, {
+    "timestamp" : 10497,
+    "offsetX" : 2030,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 70,
+      "noteName" : "AB4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 AB3",
+      "chordName" : "Gm"
+    } ]
+  }, {
+    "timestamp" : 10500,
+    "offsetX" : 2031,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 10997,
+    "offsetX" : 2112,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 11000,
+    "offsetX" : 2113,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 67,
+      "noteName" : "G4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "C3 E3 G3 AB3",
+      "chordName" : "C7"
+    } ]
+  }, {
+    "timestamp" : 11497,
+    "offsetX" : 2194,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 67,
+      "noteName" : "G4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "C3 E3 G3 AB3",
+      "chordName" : "C7"
+    } ]
+  }, {
+    "timestamp" : 11500,
+    "offsetX" : 2195,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 65,
+      "noteName" : "F4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 11997,
+    "offsetX" : 2276,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 65,
+      "noteName" : "F4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 12000,
+    "offsetX" : 2277,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 12497,
+    "offsetX" : 2378,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 12500,
+    "offsetX" : 2379,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 12997,
+    "offsetX" : 2460,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 13000,
+    "offsetX" : 2461,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 13497,
+    "offsetX" : 2542,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 13500,
+    "offsetX" : 2543,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 67,
+      "noteName" : "G4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 13997,
+    "offsetX" : 2624,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 67,
+      "noteName" : "G4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 14000,
+    "offsetX" : 2625,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G3 C4 E4",
+      "chordName" : "C"
+    } ]
+  }, {
+    "timestamp" : 14497,
+    "offsetX" : 2725,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G3 C4 E4",
+      "chordName" : "C"
+    } ]
+  }, {
+    "timestamp" : 14500,
+    "offsetX" : 2726,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 1497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 65,
+      "noteName" : "F4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 14997,
+    "offsetX" : 2807,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 15000,
+    "offsetX" : 2808,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 15497,
+    "offsetX" : 2889,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 15500,
+    "offsetX" : 2890,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 15997,
+    "offsetX" : 2971,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 65,
+      "noteName" : "F4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 16000,
+    "offsetX" : 2972,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 16497,
+    "offsetX" : 3072,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 16500,
+    "offsetX" : 3073,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 62,
+      "noteName" : "D4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 43,
+      "noteName" : "G2"
+    } ]
+  }, {
+    "timestamp" : 16997,
+    "offsetX" : 3154,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 62,
+      "noteName" : "D4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 43,
+      "noteName" : "G2"
+    } ]
+  }, {
+    "timestamp" : 17000,
+    "offsetX" : 3155,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 62,
+      "noteName" : "D4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 AB3",
+      "chordName" : "Gm"
+    } ]
+  }, {
+    "timestamp" : 17497,
+    "offsetX" : 3236,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 62,
+      "noteName" : "D4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 AB3",
+      "chordName" : "Gm"
+    } ]
+  }, {
+    "timestamp" : 17500,
+    "offsetX" : 3237,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 70,
+      "noteName" : "AB4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 43,
+      "noteName" : "G2"
+    } ]
+  }, {
+    "timestamp" : 17997,
+    "offsetX" : 3318,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 70,
+      "noteName" : "AB4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 43,
+      "noteName" : "G2"
+    } ]
+  }, {
+    "timestamp" : 18000,
+    "offsetX" : 3319,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 70,
+      "noteName" : "AB4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 AB3",
+      "chordName" : "Gm"
+    } ]
+  }, {
+    "timestamp" : 18497,
+    "offsetX" : 3419,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 70,
+      "noteName" : "AB4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G2 D3 AB3",
+      "chordName" : "Gm"
+    } ]
+  }, {
+    "timestamp" : 18500,
+    "offsetX" : 3420,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 18997,
+    "offsetX" : 3501,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 19000,
+    "offsetX" : 3502,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 67,
+      "noteName" : "G4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "C3 E3 G3 AB3",
+      "chordName" : "C7"
+    } ]
+  }, {
+    "timestamp" : 19497,
+    "offsetX" : 3583,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 67,
+      "noteName" : "G4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "C3 E3 G3 AB3",
+      "chordName" : "C7"
+    } ]
+  }, {
+    "timestamp" : 19500,
+    "offsetX" : 3584,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 65,
+      "noteName" : "F4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 19997,
+    "offsetX" : 3665,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 65,
+      "noteName" : "F4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 20000,
+    "offsetX" : 3666,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 20497,
+    "offsetX" : 3767,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 20500,
+    "offsetX" : 3768,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 20997,
+    "offsetX" : 3849,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 21000,
+    "offsetX" : 3850,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 21497,
+    "offsetX" : 3931,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 21500,
+    "offsetX" : 3932,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 67,
+      "noteName" : "G4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 21997,
+    "offsetX" : 4013,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 67,
+      "noteName" : "G4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 48,
+      "noteName" : "C3"
+    } ]
+  }, {
+    "timestamp" : 22000,
+    "offsetX" : 4014,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G3 C4 E4",
+      "chordName" : "C"
+    } ]
+  }, {
+    "timestamp" : 22497,
+    "offsetX" : 4114,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "G3 C4 E4",
+      "chordName" : "C"
+    } ]
+  }, {
+    "timestamp" : 22500,
+    "offsetX" : 4115,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 1497,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 65,
+      "noteName" : "F4"
+    }, {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 22997,
+    "offsetX" : 4196,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 23000,
+    "offsetX" : 4197,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 23497,
+    "offsetX" : 4278,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_CHORD",
+      "noteName" : "F3 A3 C4",
+      "chordName" : "F"
+    } ]
+  }, {
+    "timestamp" : 23500,
+    "offsetX" : 4279,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 497,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  }, {
+    "timestamp" : 23997,
+    "offsetX" : 4449,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 65,
+      "noteName" : "F4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 41,
+      "noteName" : "F2"
+    } ]
+  } ]
 }
