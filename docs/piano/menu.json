@@ -85,25 +85,25 @@
       "path": "piano/1/la_dame_de_monsoreau"
     },
     {
-      "title": "La valse d'Amélie (Beginner)",
+      "title": "La valse d'Amélie [beginner]",
       "author": "Jann Tiersen",
       "instrument": "piano",
       "path": "piano/1/la_valse_damelie_beginner"
     },
     {
-      "title": "La valse d'Amélie (Intermediate)",
+      "title": "La valse d'Amélie [intermediate]",
       "author": "Jann Tiersen",
       "instrument": "piano",
       "path": "piano/1/la_valse_damelie_intermediate"
     },
     {
-      "title": "La valse d'Amélie (Advanced)",
+      "title": "La valse d'Amélie [advanced]",
       "author": "Jann Tiersen",
       "instrument": "piano",
       "path": "piano/1/la_valse_damelie_advanced"
     },
     {
-      "title": "La valse d'Amélie (Pro)",
+      "title": "La valse d'Amélie [pro]",
       "author": "Jann Tiersen",
       "instrument": "piano",
       "path": "piano/1/la_valse_damelie_pro"
