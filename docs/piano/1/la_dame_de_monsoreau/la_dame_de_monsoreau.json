@@ -21,8 +21,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 315,
@@ -31,8 +30,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 333,
@@ -47,8 +45,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 648,
@@ -57,8 +54,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 666,
@@ -73,8 +69,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 981,
@@ -83,8 +78,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 1000,
@@ -99,8 +93,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 1315,
@@ -109,8 +102,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 1333,
@@ -125,8 +117,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 1648,
@@ -135,8 +126,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 1666,
@@ -151,8 +141,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 1981,
@@ -161,8 +150,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 2000,
@@ -177,8 +165,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 2315,
@@ -187,8 +174,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 2333,
@@ -203,8 +189,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 2648,
@@ -213,8 +198,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 2666,
@@ -229,8 +213,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 2981,
@@ -239,8 +222,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 3000,
@@ -255,8 +237,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 3315,
@@ -265,8 +246,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 3333,
@@ -281,8 +261,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 3648,
@@ -291,8 +270,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 3666,
@@ -307,8 +285,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 3981,
@@ -317,8 +294,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 4000,
@@ -333,8 +309,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -344,8 +319,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 4315,
@@ -354,8 +328,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 4333,
@@ -370,8 +343,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 4648,
@@ -380,8 +352,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 4666,
@@ -396,8 +367,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 4790,
@@ -406,8 +376,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 4833,
@@ -422,8 +391,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 4981,
@@ -432,8 +400,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 4989,
@@ -442,8 +409,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 75,
-      "noteName" : "DE5",
-      "grace" : false
+      "noteName" : "DE5"
     } ]
   }, {
     "timestamp" : 5000,
@@ -458,8 +424,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -469,8 +434,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 5315,
@@ -479,8 +443,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 5333,
@@ -495,8 +458,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 5648,
@@ -505,8 +467,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 5666,
@@ -521,8 +482,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 5790,
@@ -531,8 +491,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 5833,
@@ -547,8 +506,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 5981,
@@ -557,8 +515,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 5989,
@@ -567,8 +524,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 75,
-      "noteName" : "DE5",
-      "grace" : false
+      "noteName" : "DE5"
     } ]
   }, {
     "timestamp" : 6000,
@@ -583,8 +539,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -594,8 +549,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 6315,
@@ -604,8 +558,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 6333,
@@ -620,8 +573,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 6648,
@@ -630,8 +582,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 6666,
@@ -646,8 +597,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 6948,
@@ -656,8 +606,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 6981,
@@ -666,8 +615,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 7000,
@@ -682,8 +630,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -693,8 +640,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 7315,
@@ -703,13 +649,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 81,
-      "noteName" : "A5",
-      "grace" : false
+      "noteName" : "A5"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 7333,
@@ -724,8 +668,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -735,8 +678,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 7648,
@@ -745,13 +687,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 83,
-      "noteName" : "B5",
-      "grace" : false
+      "noteName" : "B5"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 7666,
@@ -766,8 +706,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -777,8 +716,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 7981,
@@ -787,13 +725,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 84,
-      "noteName" : "C6",
-      "grace" : false
+      "noteName" : "C6"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 8000,
@@ -808,8 +744,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -819,8 +754,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 8315,
@@ -829,8 +763,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 8333,
@@ -845,8 +778,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 8648,
@@ -855,8 +787,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 8666,
@@ -871,8 +802,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 8790,
@@ -881,8 +811,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 77,
-      "noteName" : "F5",
-      "grace" : false
+      "noteName" : "F5"
     } ]
   }, {
     "timestamp" : 8833,
@@ -897,8 +826,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 8981,
@@ -907,8 +835,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 8989,
@@ -917,8 +844,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 9000,
@@ -933,8 +859,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -944,8 +869,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 9315,
@@ -954,8 +878,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 9333,
@@ -970,8 +893,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 9648,
@@ -980,8 +902,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 9666,
@@ -996,8 +917,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 9790,
@@ -1006,8 +926,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 77,
-      "noteName" : "F5",
-      "grace" : false
+      "noteName" : "F5"
     } ]
   }, {
     "timestamp" : 9833,
@@ -1022,8 +941,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 9981,
@@ -1032,8 +950,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 9989,
@@ -1042,8 +959,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 10000,
@@ -1058,8 +974,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -1069,8 +984,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 10315,
@@ -1079,8 +993,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 10333,
@@ -1095,8 +1008,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 10648,
@@ -1105,8 +1017,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 10666,
@@ -1121,8 +1032,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 10948,
@@ -1131,8 +1041,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 77,
-      "noteName" : "F5",
-      "grace" : false
+      "noteName" : "F5"
     } ]
   }, {
     "timestamp" : 10981,
@@ -1141,8 +1050,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 11000,
@@ -1157,8 +1065,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -1168,8 +1075,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 11315,
@@ -1178,13 +1084,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 83,
-      "noteName" : "B5",
-      "grace" : false
+      "noteName" : "B5"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 11333,
@@ -1199,8 +1103,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -1210,8 +1113,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 11648,
@@ -1220,13 +1122,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 84,
-      "noteName" : "C6",
-      "grace" : false
+      "noteName" : "C6"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 11666,
@@ -1241,8 +1141,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -1252,8 +1151,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 11981,
@@ -1262,13 +1160,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 86,
-      "noteName" : "D6",
-      "grace" : false
+      "noteName" : "D6"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 12000,
@@ -1283,8 +1179,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -1294,8 +1189,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 12315,
@@ -1304,8 +1198,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     } ]
   }, {
     "timestamp" : 12333,
@@ -1320,8 +1213,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 12648,
@@ -1330,8 +1222,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 12666,
@@ -1346,8 +1237,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 12790,
@@ -1356,8 +1246,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 79,
-      "noteName" : "G5",
-      "grace" : false
+      "noteName" : "G5"
     } ]
   }, {
     "timestamp" : 12833,
@@ -1372,8 +1261,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 12981,
@@ -1382,8 +1270,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 12989,
@@ -1392,8 +1279,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 78,
-      "noteName" : "FG5",
-      "grace" : false
+      "noteName" : "FG5"
     } ]
   }, {
     "timestamp" : 13000,
@@ -1408,8 +1294,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -1419,8 +1304,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 13315,
@@ -1429,8 +1313,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     } ]
   }, {
     "timestamp" : 13333,
@@ -1445,8 +1328,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 13648,
@@ -1455,8 +1337,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 13666,
@@ -1471,8 +1352,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 13790,
@@ -1481,8 +1361,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 79,
-      "noteName" : "G5",
-      "grace" : false
+      "noteName" : "G5"
     } ]
   }, {
     "timestamp" : 13833,
@@ -1497,8 +1376,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 13981,
@@ -1507,8 +1385,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 13989,
@@ -1517,8 +1394,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 78,
-      "noteName" : "FG5",
-      "grace" : false
+      "noteName" : "FG5"
     } ]
   }, {
     "timestamp" : 14000,
@@ -1533,8 +1409,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -1544,8 +1419,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 14315,
@@ -1554,8 +1428,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     } ]
   }, {
     "timestamp" : 14333,
@@ -1570,8 +1443,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 14648,
@@ -1580,8 +1452,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 14666,
@@ -1596,8 +1467,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 14948,
@@ -1606,8 +1476,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 79,
-      "noteName" : "G5",
-      "grace" : false
+      "noteName" : "G5"
     } ]
   }, {
     "timestamp" : 14981,
@@ -1616,8 +1485,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 15000,
@@ -1632,8 +1500,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -1643,8 +1510,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 15315,
@@ -1653,13 +1519,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 83,
-      "noteName" : "B5",
-      "grace" : false
+      "noteName" : "B5"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     } ]
   }, {
     "timestamp" : 15333,
@@ -1674,8 +1538,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -1685,8 +1548,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 15648,
@@ -1695,13 +1557,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 84,
-      "noteName" : "C6",
-      "grace" : false
+      "noteName" : "C6"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 15666,
@@ -1716,8 +1576,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "4"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -1727,8 +1586,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 15981,
@@ -1737,13 +1595,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 86,
-      "noteName" : "D6",
-      "grace" : false
+      "noteName" : "D6"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 16000,
@@ -1758,8 +1614,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -1769,8 +1624,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 16315,
@@ -1779,8 +1633,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 16333,
@@ -1795,8 +1648,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 16648,
@@ -1805,8 +1657,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 16666,
@@ -1821,8 +1672,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 16790,
@@ -1831,8 +1681,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 88,
-      "noteName" : "E6",
-      "grace" : false
+      "noteName" : "E6"
     } ]
   }, {
     "timestamp" : 16833,
@@ -1847,8 +1696,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "4"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 16981,
@@ -1857,8 +1705,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 67,
-      "noteName" : "G4",
-      "grace" : false
+      "noteName" : "G4"
     } ]
   }, {
     "timestamp" : 16989,
@@ -1867,8 +1714,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 87,
-      "noteName" : "DE6",
-      "grace" : false
+      "noteName" : "DE6"
     } ]
   }, {
     "timestamp" : 17000,
@@ -1883,8 +1729,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -1894,8 +1739,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 17315,
@@ -1904,8 +1748,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 17333,
@@ -1920,8 +1763,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 17648,
@@ -1930,8 +1772,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 17666,
@@ -1946,8 +1787,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 17790,
@@ -1956,8 +1796,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 88,
-      "noteName" : "E6",
-      "grace" : false
+      "noteName" : "E6"
     } ]
   }, {
     "timestamp" : 17833,
@@ -1972,8 +1811,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "4"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 17981,
@@ -1982,8 +1820,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 67,
-      "noteName" : "G4",
-      "grace" : false
+      "noteName" : "G4"
     } ]
   }, {
     "timestamp" : 17989,
@@ -1992,8 +1829,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 87,
-      "noteName" : "DE6",
-      "grace" : false
+      "noteName" : "DE6"
     } ]
   }, {
     "timestamp" : 18000,
@@ -2008,8 +1844,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -2019,8 +1854,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 18315,
@@ -2029,8 +1863,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 18333,
@@ -2045,8 +1878,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 18648,
@@ -2055,8 +1887,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 18666,
@@ -2071,8 +1902,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 18981,
@@ -2081,8 +1911,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 19000,
@@ -2097,8 +1926,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 19315,
@@ -2107,8 +1935,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 19333,
@@ -2123,8 +1950,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 19648,
@@ -2133,8 +1959,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 19666,
@@ -2149,8 +1974,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 19898,
@@ -2159,8 +1983,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 88,
-      "noteName" : "E6",
-      "grace" : false
+      "noteName" : "E6"
     } ]
   }, {
     "timestamp" : 19981,
@@ -2169,8 +1992,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 20000,
@@ -2185,8 +2007,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -2196,8 +2017,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 20315,
@@ -2206,8 +2026,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 20333,
@@ -2222,8 +2041,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 20648,
@@ -2232,8 +2050,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 20666,
@@ -2248,8 +2065,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 20790,
@@ -2258,8 +2074,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 20833,
@@ -2274,8 +2089,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 20981,
@@ -2284,8 +2098,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 20989,
@@ -2294,8 +2107,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 75,
-      "noteName" : "DE5",
-      "grace" : false
+      "noteName" : "DE5"
     } ]
   }, {
     "timestamp" : 21000,
@@ -2310,8 +2122,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -2321,8 +2132,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 21315,
@@ -2331,8 +2141,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 21333,
@@ -2347,8 +2156,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 21648,
@@ -2357,8 +2165,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 21666,
@@ -2373,8 +2180,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 21790,
@@ -2383,8 +2189,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 21833,
@@ -2399,8 +2204,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 21981,
@@ -2409,8 +2213,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 21989,
@@ -2419,8 +2222,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 75,
-      "noteName" : "DE5",
-      "grace" : false
+      "noteName" : "DE5"
     } ]
   }, {
     "timestamp" : 22000,
@@ -2435,8 +2237,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -2446,8 +2247,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 22315,
@@ -2456,8 +2256,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 22333,
@@ -2472,8 +2271,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 22648,
@@ -2482,8 +2280,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 22666,
@@ -2498,8 +2295,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 22948,
@@ -2508,8 +2304,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 22981,
@@ -2518,8 +2313,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 23000,
@@ -2534,8 +2328,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -2545,8 +2338,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 23315,
@@ -2555,13 +2347,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 81,
-      "noteName" : "A5",
-      "grace" : false
+      "noteName" : "A5"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 23333,
@@ -2576,8 +2366,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -2587,8 +2376,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 23648,
@@ -2597,13 +2385,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 83,
-      "noteName" : "B5",
-      "grace" : false
+      "noteName" : "B5"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 23666,
@@ -2618,8 +2404,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -2629,8 +2414,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 23981,
@@ -2639,13 +2423,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 84,
-      "noteName" : "C6",
-      "grace" : false
+      "noteName" : "C6"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 24000,
@@ -2660,8 +2442,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -2671,8 +2452,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 24315,
@@ -2681,8 +2461,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 24333,
@@ -2697,8 +2476,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 24648,
@@ -2707,8 +2485,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 24666,
@@ -2723,8 +2500,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 24790,
@@ -2733,8 +2509,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 77,
-      "noteName" : "F5",
-      "grace" : false
+      "noteName" : "F5"
     } ]
   }, {
     "timestamp" : 24833,
@@ -2749,8 +2524,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 24981,
@@ -2759,8 +2533,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 24989,
@@ -2769,8 +2542,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 25000,
@@ -2785,8 +2557,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -2796,8 +2567,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 25315,
@@ -2806,8 +2576,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 25333,
@@ -2822,8 +2591,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 25648,
@@ -2832,8 +2600,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 25666,
@@ -2848,8 +2615,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 25790,
@@ -2858,8 +2624,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 77,
-      "noteName" : "F5",
-      "grace" : false
+      "noteName" : "F5"
     } ]
   }, {
     "timestamp" : 25833,
@@ -2874,8 +2639,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 25981,
@@ -2884,8 +2648,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 25989,
@@ -2894,8 +2657,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 26000,
@@ -2910,8 +2672,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -2921,8 +2682,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 26315,
@@ -2931,8 +2691,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 26333,
@@ -2947,8 +2706,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 26648,
@@ -2957,8 +2715,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 26666,
@@ -2973,8 +2730,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 26948,
@@ -2983,8 +2739,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 77,
-      "noteName" : "F5",
-      "grace" : false
+      "noteName" : "F5"
     } ]
   }, {
     "timestamp" : 26981,
@@ -2993,8 +2748,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 27000,
@@ -3009,8 +2763,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -3020,8 +2773,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 27315,
@@ -3030,13 +2782,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 83,
-      "noteName" : "B5",
-      "grace" : false
+      "noteName" : "B5"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 27333,
@@ -3051,8 +2801,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -3062,8 +2811,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 27648,
@@ -3072,13 +2820,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 84,
-      "noteName" : "C6",
-      "grace" : false
+      "noteName" : "C6"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 27666,
@@ -3093,8 +2839,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -3104,8 +2849,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 27981,
@@ -3114,13 +2858,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 86,
-      "noteName" : "D6",
-      "grace" : false
+      "noteName" : "D6"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 28000,
@@ -3135,8 +2877,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -3146,8 +2887,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 28315,
@@ -3156,8 +2896,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     } ]
   }, {
     "timestamp" : 28333,
@@ -3172,8 +2911,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 28648,
@@ -3182,8 +2920,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 28666,
@@ -3198,8 +2935,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 28790,
@@ -3208,8 +2944,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 79,
-      "noteName" : "G5",
-      "grace" : false
+      "noteName" : "G5"
     } ]
   }, {
     "timestamp" : 28833,
@@ -3224,8 +2959,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 28981,
@@ -3234,8 +2968,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 28989,
@@ -3244,8 +2977,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 78,
-      "noteName" : "FG5",
-      "grace" : false
+      "noteName" : "FG5"
     } ]
   }, {
     "timestamp" : 29000,
@@ -3260,8 +2992,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -3271,8 +3002,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 29315,
@@ -3281,8 +3011,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     } ]
   }, {
     "timestamp" : 29333,
@@ -3297,8 +3026,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 29648,
@@ -3307,8 +3035,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 29666,
@@ -3323,8 +3050,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 29790,
@@ -3333,8 +3059,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 79,
-      "noteName" : "G5",
-      "grace" : false
+      "noteName" : "G5"
     } ]
   }, {
     "timestamp" : 29833,
@@ -3349,8 +3074,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 29981,
@@ -3359,8 +3083,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 29989,
@@ -3369,8 +3092,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 78,
-      "noteName" : "FG5",
-      "grace" : false
+      "noteName" : "FG5"
     } ]
   }, {
     "timestamp" : 30000,
@@ -3385,8 +3107,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -3396,8 +3117,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 30315,
@@ -3406,8 +3126,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     } ]
   }, {
     "timestamp" : 30333,
@@ -3422,8 +3141,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 30648,
@@ -3432,8 +3150,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 30666,
@@ -3448,8 +3165,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 30948,
@@ -3458,8 +3174,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 79,
-      "noteName" : "G5",
-      "grace" : false
+      "noteName" : "G5"
     } ]
   }, {
     "timestamp" : 30981,
@@ -3468,8 +3183,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 31000,
@@ -3484,8 +3198,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -3495,8 +3208,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 31315,
@@ -3505,13 +3217,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 83,
-      "noteName" : "B5",
-      "grace" : false
+      "noteName" : "B5"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     } ]
   }, {
     "timestamp" : 31333,
@@ -3526,8 +3236,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -3537,8 +3246,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 31648,
@@ -3547,13 +3255,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 84,
-      "noteName" : "C6",
-      "grace" : false
+      "noteName" : "C6"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 31666,
@@ -3568,8 +3274,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "4"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -3579,8 +3284,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 31981,
@@ -3589,13 +3293,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 86,
-      "noteName" : "D6",
-      "grace" : false
+      "noteName" : "D6"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 32000,
@@ -3610,8 +3312,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -3621,8 +3322,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 32315,
@@ -3631,8 +3331,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 32333,
@@ -3647,8 +3346,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 32648,
@@ -3657,8 +3355,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 32666,
@@ -3673,8 +3370,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 32790,
@@ -3683,8 +3379,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 88,
-      "noteName" : "E6",
-      "grace" : false
+      "noteName" : "E6"
     } ]
   }, {
     "timestamp" : 32833,
@@ -3699,8 +3394,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "4"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 32981,
@@ -3709,8 +3403,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 67,
-      "noteName" : "G4",
-      "grace" : false
+      "noteName" : "G4"
     } ]
   }, {
     "timestamp" : 32989,
@@ -3719,8 +3412,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 87,
-      "noteName" : "DE6",
-      "grace" : false
+      "noteName" : "DE6"
     } ]
   }, {
     "timestamp" : 33000,
@@ -3735,8 +3427,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -3746,8 +3437,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 33315,
@@ -3756,8 +3446,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 33333,
@@ -3772,8 +3461,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 33648,
@@ -3782,8 +3470,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 33666,
@@ -3798,8 +3485,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 33790,
@@ -3808,8 +3494,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 88,
-      "noteName" : "E6",
-      "grace" : false
+      "noteName" : "E6"
     } ]
   }, {
     "timestamp" : 33833,
@@ -3824,8 +3509,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "4"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 33981,
@@ -3834,8 +3518,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 67,
-      "noteName" : "G4",
-      "grace" : false
+      "noteName" : "G4"
     } ]
   }, {
     "timestamp" : 33989,
@@ -3844,8 +3527,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 87,
-      "noteName" : "DE6",
-      "grace" : false
+      "noteName" : "DE6"
     } ]
   }, {
     "timestamp" : 34000,
@@ -3860,8 +3542,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -3871,8 +3552,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 34315,
@@ -3881,8 +3561,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 34333,
@@ -3897,8 +3576,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 34648,
@@ -3907,8 +3585,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 34666,
@@ -3923,8 +3600,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 34981,
@@ -3933,8 +3609,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 35000,
@@ -3949,8 +3624,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 35315,
@@ -3959,8 +3633,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 35333,
@@ -3975,8 +3648,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 35648,
@@ -3985,8 +3657,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 35666,
@@ -4001,8 +3672,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 35898,
@@ -4011,8 +3681,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 88,
-      "noteName" : "E6",
-      "grace" : false
+      "noteName" : "E6"
     } ]
   }, {
     "timestamp" : 35981,
@@ -4021,8 +3690,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 36000,
@@ -4037,8 +3705,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -4048,8 +3715,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 36156,
@@ -4058,8 +3724,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 36166,
@@ -4074,8 +3739,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 36315,
@@ -4084,8 +3748,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 36322,
@@ -4094,8 +3757,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 36333,
@@ -4110,8 +3772,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -4121,8 +3782,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 36648,
@@ -4131,8 +3791,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 36666,
@@ -4147,8 +3806,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 36981,
@@ -4157,8 +3815,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 37000,
@@ -4173,8 +3830,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 37315,
@@ -4183,8 +3839,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 37333,
@@ -4199,8 +3854,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 37439,
@@ -4209,8 +3863,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 77,
-      "noteName" : "F5",
-      "grace" : false
+      "noteName" : "F5"
     } ]
   }, {
     "timestamp" : 37500,
@@ -4225,8 +3878,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "4"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 37648,
@@ -4235,8 +3887,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 37656,
@@ -4245,8 +3896,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 37666,
@@ -4261,8 +3911,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -4272,8 +3921,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 37822,
@@ -4282,8 +3930,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 37833,
@@ -4298,8 +3945,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 37981,
@@ -4308,8 +3954,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 37989,
@@ -4318,8 +3963,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 38000,
@@ -4334,8 +3978,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -4345,8 +3988,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 38156,
@@ -4355,8 +3997,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 38166,
@@ -4371,8 +4012,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 38315,
@@ -4381,8 +4021,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     } ]
   }, {
     "timestamp" : 38322,
@@ -4391,8 +4030,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 38333,
@@ -4407,8 +4045,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -4418,8 +4055,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 38648,
@@ -4428,8 +4064,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 38666,
@@ -4444,8 +4079,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 38981,
@@ -4454,8 +4088,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 39000,
@@ -4470,8 +4103,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 39315,
@@ -4480,8 +4112,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     } ]
   }, {
     "timestamp" : 39333,
@@ -4496,8 +4127,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 39648,
@@ -4506,8 +4136,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 39666,
@@ -4522,8 +4151,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 39914,
@@ -4532,8 +4160,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 39981,
@@ -4542,8 +4169,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 40000,
@@ -4558,8 +4184,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -4569,8 +4194,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 40156,
@@ -4579,8 +4203,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 40166,
@@ -4595,8 +4218,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 40315,
@@ -4605,8 +4227,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 40322,
@@ -4615,8 +4236,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 40333,
@@ -4631,8 +4251,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -4642,8 +4261,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 40648,
@@ -4652,8 +4270,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 40666,
@@ -4668,8 +4285,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 40981,
@@ -4678,8 +4294,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 67,
-      "noteName" : "G4",
-      "grace" : false
+      "noteName" : "G4"
     } ]
   }, {
     "timestamp" : 41000,
@@ -4694,8 +4309,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 41315,
@@ -4704,8 +4318,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 41333,
@@ -4720,8 +4333,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 41439,
@@ -4730,8 +4342,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 41500,
@@ -4746,8 +4357,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "4"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 41648,
@@ -4756,8 +4366,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 41656,
@@ -4766,8 +4375,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 41666,
@@ -4782,8 +4390,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -4793,8 +4400,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 41822,
@@ -4803,8 +4409,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 41833,
@@ -4819,8 +4424,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 41981,
@@ -4829,8 +4433,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 67,
-      "noteName" : "G4",
-      "grace" : false
+      "noteName" : "G4"
     } ]
   }, {
     "timestamp" : 41989,
@@ -4839,8 +4442,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 42000,
@@ -4855,8 +4457,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -4866,8 +4467,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 42156,
@@ -4876,8 +4476,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 42166,
@@ -4892,8 +4491,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 42315,
@@ -4902,8 +4500,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 42322,
@@ -4912,8 +4509,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 42333,
@@ -4928,8 +4524,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -4939,8 +4534,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 42648,
@@ -4949,8 +4543,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 42666,
@@ -4965,8 +4558,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 42981,
@@ -4975,8 +4567,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 43000,
@@ -4991,8 +4582,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 43315,
@@ -5001,8 +4591,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 43333,
@@ -5017,8 +4606,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 43648,
@@ -5027,8 +4615,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 43666,
@@ -5043,8 +4630,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 43914,
@@ -5053,8 +4639,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 43981,
@@ -5063,8 +4648,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 44000,
@@ -5079,14 +4663,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 44156,
@@ -5095,8 +4677,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 44166,
@@ -5111,8 +4692,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 44315,
@@ -5121,8 +4701,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 44322,
@@ -5131,8 +4710,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 44333,
@@ -5147,14 +4725,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 44648,
@@ -5163,8 +4739,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 44666,
@@ -5174,8 +4749,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 44981,
@@ -5184,8 +4758,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 45000,
@@ -5195,8 +4768,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 45315,
@@ -5205,8 +4777,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 45333,
@@ -5216,8 +4787,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 45439,
@@ -5226,8 +4796,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 45500,
@@ -5242,8 +4811,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 45648,
@@ -5252,8 +4820,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 45656,
@@ -5262,8 +4829,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 45666,
@@ -5278,14 +4844,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 45822,
@@ -5294,8 +4858,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 45833,
@@ -5310,8 +4873,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 45981,
@@ -5320,8 +4882,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 45989,
@@ -5330,8 +4891,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 46000,
@@ -5346,14 +4906,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 46156,
@@ -5362,8 +4920,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 68,
-      "noteName" : "GA4",
-      "grace" : false
+      "noteName" : "GA4"
     } ]
   }, {
     "timestamp" : 46166,
@@ -5378,8 +4935,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 46315,
@@ -5388,8 +4944,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 46322,
@@ -5398,8 +4953,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 46333,
@@ -5414,14 +4968,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "4"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 46648,
@@ -5430,8 +4982,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 46666,
@@ -5441,8 +4992,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 46981,
@@ -5451,8 +5001,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 47000,
@@ -5462,8 +5011,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 47315,
@@ -5472,8 +5020,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 47333,
@@ -5483,8 +5030,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 47648,
@@ -5493,8 +5039,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 47666,
@@ -5504,8 +5049,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 47756,
@@ -5514,8 +5058,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 47833,
@@ -5530,8 +5073,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 47981,
@@ -5540,8 +5082,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 47989,
@@ -5550,8 +5091,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 48000,
@@ -5566,14 +5106,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 48315,
@@ -5582,8 +5120,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 48333,
@@ -5593,8 +5130,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 48648,
@@ -5603,8 +5139,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 48666,
@@ -5614,8 +5149,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 48981,
@@ -5624,8 +5158,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 49000,
@@ -5635,8 +5168,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 49315,
@@ -5645,8 +5177,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 49333,
@@ -5656,8 +5187,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 49580,
@@ -5666,8 +5196,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 49648,
@@ -5676,8 +5205,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 49666,
@@ -5692,14 +5220,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "4"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 49831,
@@ -5708,8 +5234,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 49833,
@@ -5724,8 +5249,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 49981,
@@ -5734,8 +5258,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 49998,
@@ -5744,8 +5267,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 50000,
@@ -5760,14 +5282,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 50315,
@@ -5776,8 +5296,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 50333,
@@ -5787,8 +5306,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 50648,
@@ -5797,8 +5315,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 50666,
@@ -5808,8 +5325,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 50981,
@@ -5818,8 +5334,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 51000,
@@ -5829,8 +5344,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 51315,
@@ -5839,8 +5353,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 51333,
@@ -5850,8 +5363,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 51648,
@@ -5860,8 +5372,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 51666,
@@ -5871,8 +5382,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 51898,
@@ -5881,8 +5391,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 68,
-      "noteName" : "GA4",
-      "grace" : false
+      "noteName" : "GA4"
     } ]
   }, {
     "timestamp" : 51981,
@@ -5891,8 +5400,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 52000,
@@ -5907,8 +5415,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -5918,8 +5425,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 52156,
@@ -5928,8 +5434,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 52166,
@@ -5944,8 +5449,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 52315,
@@ -5954,8 +5458,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 52322,
@@ -5964,8 +5467,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 52333,
@@ -5980,8 +5482,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -5991,8 +5492,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 52648,
@@ -6001,8 +5501,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 52666,
@@ -6017,8 +5516,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 52981,
@@ -6027,8 +5525,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 53000,
@@ -6043,8 +5540,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 53315,
@@ -6053,8 +5549,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 53333,
@@ -6069,8 +5564,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 53439,
@@ -6079,8 +5573,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 77,
-      "noteName" : "F5",
-      "grace" : false
+      "noteName" : "F5"
     } ]
   }, {
     "timestamp" : 53500,
@@ -6095,8 +5588,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "4"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 53648,
@@ -6105,8 +5597,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 53656,
@@ -6115,8 +5606,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 53666,
@@ -6131,8 +5621,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -6142,8 +5631,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 53822,
@@ -6152,8 +5640,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 53833,
@@ -6168,8 +5655,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 53981,
@@ -6178,8 +5664,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 53989,
@@ -6188,8 +5673,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 54000,
@@ -6204,8 +5688,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -6215,8 +5698,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 54156,
@@ -6225,8 +5707,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 54166,
@@ -6241,8 +5722,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 54315,
@@ -6251,8 +5731,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     } ]
   }, {
     "timestamp" : 54322,
@@ -6261,8 +5740,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 54333,
@@ -6277,8 +5755,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -6288,8 +5765,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 54648,
@@ -6298,8 +5774,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 54666,
@@ -6314,8 +5789,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 54981,
@@ -6324,8 +5798,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 55000,
@@ -6340,8 +5813,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 55315,
@@ -6350,8 +5822,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     } ]
   }, {
     "timestamp" : 55333,
@@ -6366,8 +5837,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 55648,
@@ -6376,8 +5846,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 55666,
@@ -6392,8 +5861,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 55914,
@@ -6402,8 +5870,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 55981,
@@ -6412,8 +5879,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 56000,
@@ -6428,8 +5894,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -6439,8 +5904,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 56156,
@@ -6449,8 +5913,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 56166,
@@ -6465,8 +5928,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 56315,
@@ -6475,8 +5937,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 56322,
@@ -6485,8 +5946,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 56333,
@@ -6501,8 +5961,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -6512,8 +5971,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 56648,
@@ -6522,8 +5980,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 56666,
@@ -6538,8 +5995,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 56981,
@@ -6548,8 +6004,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 67,
-      "noteName" : "G4",
-      "grace" : false
+      "noteName" : "G4"
     } ]
   }, {
     "timestamp" : 57000,
@@ -6564,8 +6019,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 57315,
@@ -6574,8 +6028,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 57333,
@@ -6590,8 +6043,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 57439,
@@ -6600,8 +6052,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 57500,
@@ -6616,8 +6067,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "4"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 57648,
@@ -6626,8 +6076,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 57656,
@@ -6636,8 +6085,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 57666,
@@ -6652,8 +6100,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -6663,8 +6110,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 57822,
@@ -6673,8 +6119,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 57833,
@@ -6689,8 +6134,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 57981,
@@ -6699,8 +6143,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 67,
-      "noteName" : "G4",
-      "grace" : false
+      "noteName" : "G4"
     } ]
   }, {
     "timestamp" : 57989,
@@ -6709,8 +6152,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 58000,
@@ -6725,8 +6167,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -6736,8 +6177,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 58156,
@@ -6746,8 +6186,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 58166,
@@ -6762,8 +6201,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 58315,
@@ -6772,8 +6210,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 58322,
@@ -6782,8 +6219,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 58333,
@@ -6798,8 +6234,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
@@ -6809,8 +6244,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 58648,
@@ -6819,8 +6253,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 58666,
@@ -6835,8 +6268,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 58981,
@@ -6845,8 +6277,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 59000,
@@ -6861,8 +6292,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 59315,
@@ -6871,8 +6301,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 59333,
@@ -6887,8 +6316,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 59648,
@@ -6897,8 +6325,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 59666,
@@ -6913,8 +6340,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 59914,
@@ -6923,8 +6349,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 59981,
@@ -6933,8 +6358,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 60000,
@@ -6949,14 +6373,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 60156,
@@ -6965,8 +6387,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 60166,
@@ -6981,8 +6402,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 60315,
@@ -6991,8 +6411,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 60322,
@@ -7001,8 +6420,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 60333,
@@ -7017,14 +6435,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 60648,
@@ -7033,8 +6449,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 60666,
@@ -7044,8 +6459,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 60981,
@@ -7054,8 +6468,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 61000,
@@ -7065,8 +6478,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 61315,
@@ -7075,8 +6487,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 61333,
@@ -7086,8 +6497,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 61439,
@@ -7096,8 +6506,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 61500,
@@ -7112,8 +6521,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 61648,
@@ -7122,8 +6530,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 61656,
@@ -7132,8 +6539,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 61666,
@@ -7148,14 +6554,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 61822,
@@ -7164,8 +6568,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 61833,
@@ -7180,8 +6583,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "1"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 61981,
@@ -7190,8 +6592,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 65,
-      "noteName" : "F4",
-      "grace" : false
+      "noteName" : "F4"
     } ]
   }, {
     "timestamp" : 61989,
@@ -7200,8 +6601,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 62000,
@@ -7216,14 +6616,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 62156,
@@ -7232,8 +6630,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 68,
-      "noteName" : "GA4",
-      "grace" : false
+      "noteName" : "GA4"
     } ]
   }, {
     "timestamp" : 62166,
@@ -7248,8 +6645,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 62315,
@@ -7258,8 +6654,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 62322,
@@ -7268,8 +6663,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 62333,
@@ -7284,14 +6678,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "4"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 62648,
@@ -7300,8 +6692,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 62666,
@@ -7311,8 +6702,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 62981,
@@ -7321,8 +6711,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 63000,
@@ -7332,8 +6721,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 63315,
@@ -7342,8 +6730,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 63333,
@@ -7353,8 +6740,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 63648,
@@ -7363,8 +6749,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 63666,
@@ -7374,8 +6759,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 63756,
@@ -7384,8 +6768,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 63833,
@@ -7400,8 +6783,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 63981,
@@ -7410,8 +6792,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 63989,
@@ -7420,8 +6801,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 64000,
@@ -7436,14 +6816,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 64315,
@@ -7452,8 +6830,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 64333,
@@ -7463,8 +6840,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 64648,
@@ -7473,8 +6849,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 64666,
@@ -7484,8 +6859,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 64981,
@@ -7494,8 +6868,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 65000,
@@ -7505,8 +6878,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 65315,
@@ -7515,8 +6887,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 65333,
@@ -7526,8 +6897,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 65580,
@@ -7536,8 +6906,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 65648,
@@ -7546,8 +6915,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 65666,
@@ -7562,14 +6930,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "4"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 65831,
@@ -7578,8 +6944,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 65833,
@@ -7594,8 +6959,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 65981,
@@ -7604,8 +6968,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 65998,
@@ -7614,8 +6977,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 66000,
@@ -7630,14 +6992,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "2"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 66315,
@@ -7646,8 +7006,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 66333,
@@ -7657,8 +7016,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 66648,
@@ -7667,8 +7025,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 66666,
@@ -7678,8 +7035,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 66981,
@@ -7688,8 +7044,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 67000,
@@ -7699,8 +7054,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 67315,
@@ -7709,8 +7063,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     } ]
   }, {
     "timestamp" : 67333,
@@ -7720,8 +7073,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 67648,
@@ -7730,8 +7082,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 56,
-      "noteName" : "GA3",
-      "grace" : false
+      "noteName" : "GA3"
     } ]
   }, {
     "timestamp" : 67666,
@@ -7741,8 +7092,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 67740,
@@ -7751,8 +7101,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 68,
-      "noteName" : "GA4",
-      "grace" : false
+      "noteName" : "GA4"
     } ]
   }, {
     "timestamp" : 67833,
@@ -7767,8 +7116,7 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 67981,
@@ -7777,8 +7125,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 67989,
@@ -7787,8 +7134,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 68000,
@@ -7803,14 +7149,12 @@
         "PIANO_RIGHT_HAND" : {
           "finger" : "3"
         }
-      },
-      "grace" : false
+      }
     }, {
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 68315,
@@ -7819,8 +7163,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 68333,
@@ -7830,8 +7173,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 68648,
@@ -7840,8 +7182,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 68666,
@@ -7851,8 +7192,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 68981,
@@ -7861,8 +7201,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 69000,
@@ -7872,8 +7211,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 69315,
@@ -7882,8 +7220,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   }, {
     "timestamp" : 69333,
@@ -7893,8 +7230,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 69648,
@@ -7903,8 +7239,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 69666,
@@ -7914,8 +7249,7 @@
       "duration" : 315,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 69981,
@@ -7924,8 +7258,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 70000,
@@ -7940,8 +7273,7 @@
         "PIANO_LEFT_HAND" : {
           "finger" : "5"
         }
-      },
-      "grace" : false
+      }
     } ]
   }, {
     "timestamp" : 71798,
@@ -7950,8 +7282,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 71898,
@@ -7960,8 +7291,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     } ]
   } ]
 }

@@ -16,14 +16,12 @@
       "duration" : 2410,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 50,
-      "noteName" : "D3",
-      "grace" : false
+      "noteName" : "D3"
     } ]
   }, {
     "timestamp" : 1314,
@@ -32,8 +30,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 50,
-      "noteName" : "D3",
-      "grace" : false
+      "noteName" : "D3"
     } ]
   }, {
     "timestamp" : 1384,
@@ -43,20 +40,17 @@
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 2410,
@@ -65,8 +59,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 2538,
@@ -76,8 +69,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 2698,
@@ -86,18 +78,15 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 2756,
@@ -106,8 +95,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 2769,
@@ -117,14 +105,12 @@
       "duration" : 1314,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 45,
-      "noteName" : "A2",
-      "grace" : false
+      "noteName" : "A2"
     } ]
   }, {
     "timestamp" : 4083,
@@ -133,13 +119,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 45,
-      "noteName" : "A2",
-      "grace" : false
+      "noteName" : "A2"
     } ]
   }, {
     "timestamp" : 4153,
@@ -149,26 +133,22 @@
       "duration" : 1314,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 5467,
@@ -177,23 +157,19 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 5538,
@@ -203,14 +179,12 @@
       "duration" : 1533,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 50,
-      "noteName" : "D3",
-      "grace" : false
+      "noteName" : "D3"
     } ]
   }, {
     "timestamp" : 6852,
@@ -219,8 +193,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 50,
-      "noteName" : "D3",
-      "grace" : false
+      "noteName" : "D3"
     } ]
   }, {
     "timestamp" : 6923,
@@ -230,20 +203,17 @@
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 7071,
@@ -252,8 +222,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 7153,
@@ -263,8 +232,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 7371,
@@ -273,8 +241,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 7384,
@@ -284,8 +251,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 7602,
@@ -294,8 +260,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 7615,
@@ -305,8 +270,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 7833,
@@ -315,8 +279,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 7846,
@@ -326,8 +289,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 8064,
@@ -336,8 +298,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 8076,
@@ -347,8 +308,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 8237,
@@ -357,18 +317,15 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 8294,
@@ -377,8 +334,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 8307,
@@ -388,14 +344,12 @@
       "duration" : 2191,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 45,
-      "noteName" : "A2",
-      "grace" : false
+      "noteName" : "A2"
     } ]
   }, {
     "timestamp" : 9621,
@@ -404,8 +358,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 45,
-      "noteName" : "A2",
-      "grace" : false
+      "noteName" : "A2"
     } ]
   }, {
     "timestamp" : 9692,
@@ -415,20 +368,17 @@
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 10498,
@@ -437,8 +387,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 10615,
@@ -448,8 +397,7 @@
       "duration" : 437,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 11006,
@@ -458,18 +406,15 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 11052,
@@ -478,8 +423,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     } ]
   }, {
     "timestamp" : 11076,
@@ -489,14 +433,12 @@
       "duration" : 2410,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 12390,
@@ -505,8 +447,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 12461,
@@ -516,14 +457,12 @@
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 13486,
@@ -532,8 +471,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 13615,
@@ -543,8 +481,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 13775,
@@ -553,13 +490,11 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 13833,
@@ -568,8 +503,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 13846,
@@ -579,14 +513,12 @@
       "duration" : 2629,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     } ]
   }, {
     "timestamp" : 15160,
@@ -595,8 +527,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     } ]
   }, {
     "timestamp" : 15230,
@@ -606,20 +537,17 @@
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 16475,
@@ -628,8 +556,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 16544,
@@ -638,18 +565,15 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 16615,
@@ -659,14 +583,12 @@
       "duration" : 1533,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 17929,
@@ -675,8 +597,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 17999,
@@ -686,14 +607,12 @@
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 18148,
@@ -702,8 +621,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 18230,
@@ -713,8 +631,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 18448,
@@ -723,8 +640,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 18461,
@@ -734,8 +650,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 18679,
@@ -744,8 +659,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 18692,
@@ -755,8 +669,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 18910,
@@ -765,8 +678,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 18923,
@@ -776,8 +688,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 19141,
@@ -786,8 +697,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 19153,
@@ -797,8 +707,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 19313,
@@ -807,13 +716,11 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 19371,
@@ -822,8 +729,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 19384,
@@ -833,14 +739,12 @@
       "duration" : 2629,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     } ]
   }, {
     "timestamp" : 20698,
@@ -849,8 +753,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     } ]
   }, {
     "timestamp" : 20769,
@@ -860,20 +763,17 @@
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 22013,
@@ -882,8 +782,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 22083,
@@ -892,18 +791,15 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 22153,
@@ -913,20 +809,17 @@
       "duration" : 2191,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     }, {
       "duration" : 2191,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 86,
-      "noteName" : "D6",
-      "grace" : false
+      "noteName" : "D6"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 50,
-      "noteName" : "D3",
-      "grace" : false
+      "noteName" : "D3"
     } ]
   }, {
     "timestamp" : 23467,
@@ -935,8 +828,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 50,
-      "noteName" : "D3",
-      "grace" : false
+      "noteName" : "D3"
     } ]
   }, {
     "timestamp" : 23538,
@@ -946,20 +838,17 @@
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 24344,
@@ -968,13 +857,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     }, {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 86,
-      "noteName" : "D6",
-      "grace" : false
+      "noteName" : "D6"
     } ]
   }, {
     "timestamp" : 24461,
@@ -984,14 +871,12 @@
       "duration" : 437,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     }, {
       "duration" : 437,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 84,
-      "noteName" : "C6",
-      "grace" : false
+      "noteName" : "C6"
     } ]
   }, {
     "timestamp" : 24852,
@@ -1000,18 +885,15 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 24898,
@@ -1020,13 +902,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     }, {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 84,
-      "noteName" : "C6",
-      "grace" : false
+      "noteName" : "C6"
     } ]
   }, {
     "timestamp" : 24923,
@@ -1036,20 +916,17 @@
       "duration" : 1314,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     }, {
       "duration" : 1314,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 83,
-      "noteName" : "B5",
-      "grace" : false
+      "noteName" : "B5"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 45,
-      "noteName" : "A2",
-      "grace" : false
+      "noteName" : "A2"
     } ]
   }, {
     "timestamp" : 26237,
@@ -1058,18 +935,15 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     }, {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 83,
-      "noteName" : "B5",
-      "grace" : false
+      "noteName" : "B5"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 45,
-      "noteName" : "A2",
-      "grace" : false
+      "noteName" : "A2"
     } ]
   }, {
     "timestamp" : 26307,
@@ -1079,32 +953,27 @@
       "duration" : 1314,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     }, {
       "duration" : 1314,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 81,
-      "noteName" : "A5",
-      "grace" : false
+      "noteName" : "A5"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 27621,
@@ -1113,28 +982,23 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     }, {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 81,
-      "noteName" : "A5",
-      "grace" : false
+      "noteName" : "A5"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 27692,
@@ -1144,20 +1008,17 @@
       "duration" : 1533,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     }, {
       "duration" : 1533,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 86,
-      "noteName" : "D6",
-      "grace" : false
+      "noteName" : "D6"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 50,
-      "noteName" : "D3",
-      "grace" : false
+      "noteName" : "D3"
     } ]
   }, {
     "timestamp" : 29006,
@@ -1166,8 +1027,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 50,
-      "noteName" : "D3",
-      "grace" : false
+      "noteName" : "D3"
     } ]
   }, {
     "timestamp" : 29076,
@@ -1177,20 +1037,17 @@
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 29225,
@@ -1199,13 +1056,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     }, {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 86,
-      "noteName" : "D6",
-      "grace" : false
+      "noteName" : "D6"
     } ]
   }, {
     "timestamp" : 29307,
@@ -1215,8 +1070,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 29525,
@@ -1225,8 +1079,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 29538,
@@ -1236,8 +1089,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 29756,
@@ -1246,8 +1098,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 29769,
@@ -1257,8 +1108,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 29987,
@@ -1267,8 +1117,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 29999,
@@ -1278,8 +1127,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 30217,
@@ -1288,8 +1136,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 30230,
@@ -1299,8 +1146,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 30390,
@@ -1309,18 +1155,15 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 62,
-      "noteName" : "D4",
-      "grace" : false
+      "noteName" : "D4"
     } ]
   }, {
     "timestamp" : 30448,
@@ -1329,8 +1172,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 30461,
@@ -1340,20 +1182,17 @@
       "duration" : 2191,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     }, {
       "duration" : 2191,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 83,
-      "noteName" : "B5",
-      "grace" : false
+      "noteName" : "B5"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 45,
-      "noteName" : "A2",
-      "grace" : false
+      "noteName" : "A2"
     } ]
   }, {
     "timestamp" : 31775,
@@ -1362,8 +1201,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 45,
-      "noteName" : "A2",
-      "grace" : false
+      "noteName" : "A2"
     } ]
   }, {
     "timestamp" : 31846,
@@ -1373,20 +1211,17 @@
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 32652,
@@ -1395,13 +1230,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     }, {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 83,
-      "noteName" : "B5",
-      "grace" : false
+      "noteName" : "B5"
     } ]
   }, {
     "timestamp" : 32769,
@@ -1411,14 +1244,12 @@
       "duration" : 437,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     }, {
       "duration" : 437,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 81,
-      "noteName" : "A5",
-      "grace" : false
+      "noteName" : "A5"
     } ]
   }, {
     "timestamp" : 33160,
@@ -1427,18 +1258,15 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 33206,
@@ -1447,13 +1275,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 69,
-      "noteName" : "A4",
-      "grace" : false
+      "noteName" : "A4"
     }, {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 81,
-      "noteName" : "A5",
-      "grace" : false
+      "noteName" : "A5"
     } ]
   }, {
     "timestamp" : 33230,
@@ -1463,20 +1289,17 @@
       "duration" : 2191,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     }, {
       "duration" : 2191,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 84,
-      "noteName" : "C6",
-      "grace" : false
+      "noteName" : "C6"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 34544,
@@ -1485,8 +1308,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 34615,
@@ -1496,14 +1318,12 @@
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 35421,
@@ -1512,13 +1332,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     }, {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 84,
-      "noteName" : "C6",
-      "grace" : false
+      "noteName" : "C6"
     } ]
   }, {
     "timestamp" : 35538,
@@ -1528,14 +1346,12 @@
       "duration" : 437,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     }, {
       "duration" : 437,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 83,
-      "noteName" : "B5",
-      "grace" : false
+      "noteName" : "B5"
     } ]
   }, {
     "timestamp" : 35929,
@@ -1544,13 +1360,11 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 35975,
@@ -1559,13 +1373,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     }, {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 83,
-      "noteName" : "B5",
-      "grace" : false
+      "noteName" : "B5"
     } ]
   }, {
     "timestamp" : 35999,
@@ -1575,20 +1387,17 @@
       "duration" : 2629,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     }, {
       "duration" : 2629,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     } ]
   }, {
     "timestamp" : 37313,
@@ -1597,8 +1406,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     } ]
   }, {
     "timestamp" : 37384,
@@ -1608,20 +1416,17 @@
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 38628,
@@ -1630,13 +1435,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     }, {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 76,
-      "noteName" : "E5",
-      "grace" : false
+      "noteName" : "E5"
     } ]
   }, {
     "timestamp" : 38698,
@@ -1645,18 +1448,15 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 38769,
@@ -1666,20 +1466,17 @@
       "duration" : 1533,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     }, {
       "duration" : 1533,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 84,
-      "noteName" : "C6",
-      "grace" : false
+      "noteName" : "C6"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 40083,
@@ -1688,8 +1485,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 53,
-      "noteName" : "F3",
-      "grace" : false
+      "noteName" : "F3"
     } ]
   }, {
     "timestamp" : 40153,
@@ -1699,14 +1495,12 @@
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 40302,
@@ -1715,13 +1509,11 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     }, {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 84,
-      "noteName" : "C6",
-      "grace" : false
+      "noteName" : "C6"
     } ]
   }, {
     "timestamp" : 40384,
@@ -1731,8 +1523,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 40602,
@@ -1741,8 +1532,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 74,
-      "noteName" : "D5",
-      "grace" : false
+      "noteName" : "D5"
     } ]
   }, {
     "timestamp" : 40615,
@@ -1752,8 +1542,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 40833,
@@ -1762,8 +1551,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 40846,
@@ -1773,8 +1561,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 41064,
@@ -1783,8 +1570,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 41076,
@@ -1794,8 +1580,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 41294,
@@ -1804,8 +1589,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 72,
-      "noteName" : "C5",
-      "grace" : false
+      "noteName" : "C5"
     } ]
   }, {
     "timestamp" : 41307,
@@ -1815,8 +1599,7 @@
       "duration" : 218,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 41467,
@@ -1825,13 +1608,11 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
-      "noteName" : "A3",
-      "grace" : false
+      "noteName" : "A3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 60,
-      "noteName" : "C4",
-      "grace" : false
+      "noteName" : "C4"
     } ]
   }, {
     "timestamp" : 41525,
@@ -1840,8 +1621,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 71,
-      "noteName" : "B4",
-      "grace" : false
+      "noteName" : "B4"
     } ]
   }, {
     "timestamp" : 41538,
@@ -1851,14 +1631,12 @@
       "duration" : 2629,
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     } ]
   }, {
     "timestamp" : 42852,
@@ -1867,8 +1645,7 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 48,
-      "noteName" : "C3",
-      "grace" : false
+      "noteName" : "C3"
     } ]
   }, {
     "timestamp" : 42923,
@@ -1878,20 +1655,17 @@
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     }, {
       "duration" : 1314,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   }, {
     "timestamp" : 44167,
@@ -1900,8 +1674,7 @@
     "notesOff" : [ {
       "noteType" : "RIGHT_HAND_NOTE",
       "noteValue" : 64,
-      "noteName" : "E4",
-      "grace" : false
+      "noteName" : "E4"
     } ]
   }, {
     "timestamp" : 44237,
@@ -1910,18 +1683,15 @@
     "notesOff" : [ {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 52,
-      "noteName" : "E3",
-      "grace" : false
+      "noteName" : "E3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 55,
-      "noteName" : "G3",
-      "grace" : false
+      "noteName" : "G3"
     }, {
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 59,
-      "noteName" : "B3",
-      "grace" : false
+      "noteName" : "B3"
     } ]
   } ]
 }
