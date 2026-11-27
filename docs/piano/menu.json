@@ -49,16 +49,64 @@
       "path": "piano/1/el_condor_pasa"
     },
     {
+      "title": "Für Elise",
+      "author": "Ludwig van Beethoven",
+      "instrument": "piano",
+      "path": "piano/1/fur_elise"
+    },
+    {
       "title": "Greensleeves",
       "author": "English Traditional",
       "instrument": "piano",
       "path": "piano/1/greensleeves"
     },
     {
+      "title": "Havana",
+      "author": "Camila Cabello, Young Thug",
+      "instrument": "piano",
+      "path": "piano/1/havana"
+    },
+    {
       "title": "Hijo de la luna",
       "author": "Mecano",
       "instrument": "piano",
       "path": "piano/1/hijo_de_la_luna"
+    },
+    {
+      "title": "House of the Rising Sun",
+      "author": "The Animals",
+      "instrument": "piano",
+      "path": "piano/1/house_of_rising_sun"
+    },
+    {
+      "title": "La Dame de Monsoreau",
+      "author": "Bernard Fossard",
+      "instrument": "piano",
+      "path": "piano/1/la_dame_de_monsoreau"
+    },
+    {
+      "title": "La valse d'Amélie (Beginner)",
+      "author": "Jann Tiersen",
+      "instrument": "piano",
+      "path": "piano/1/la_valse_damelie_beginner"
+    },
+    {
+      "title": "La valse d'Amélie (Intermediate)",
+      "author": "Jann Tiersen",
+      "instrument": "piano",
+      "path": "piano/1/la_valse_damelie_intermediate"
+    },
+    {
+      "title": "La valse d'Amélie (Advanced)",
+      "author": "Jann Tiersen",
+      "instrument": "piano",
+      "path": "piano/1/la_valse_damelie_advanced"
+    },
+    {
+      "title": "La valse d'Amélie (Pro)",
+      "author": "Jann Tiersen",
+      "instrument": "piano",
+      "path": "piano/1/la_valse_damelie_pro"
     },
     {
       "title": "No Woman No Cry",

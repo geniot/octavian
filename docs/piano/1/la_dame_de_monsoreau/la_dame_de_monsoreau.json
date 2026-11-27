@@ -1,0 +1,7967 @@
+{
+  "title" : "La Dame de Monsoreau",
+  "author" : "Bernard Fossard",
+  "pngWidth" : 19143,
+  "pngHeight" : 341,
+  "sheetWidth" : 19143,
+  "sheetHeight" : 341,
+  "playHeadWidth" : 23,
+  "selectionRanges" : [ ],
+  "barOffsets" : [ 27, 1168, 2223, 3279, 4334, 5389, 6444, 7500, 8555, 9610, 10733, 11841, 12974, 13977, 15100, 16208, 17341, 18370 ],
+  "points" : [ {
+    "timestamp" : 0,
+    "offsetX" : 185,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 315,
+    "offsetX" : 262,
+    "bar" : 1,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 333,
+    "offsetX" : 267,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 648,
+    "offsetX" : 344,
+    "bar" : 1,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 666,
+    "offsetX" : 349,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 981,
+    "offsetX" : 426,
+    "bar" : 1,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 1000,
+    "offsetX" : 431,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 1315,
+    "offsetX" : 508,
+    "bar" : 1,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 1333,
+    "offsetX" : 513,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 1648,
+    "offsetX" : 590,
+    "bar" : 1,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 1666,
+    "offsetX" : 595,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 1981,
+    "offsetX" : 672,
+    "bar" : 1,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 2000,
+    "offsetX" : 677,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 2315,
+    "offsetX" : 754,
+    "bar" : 1,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 2333,
+    "offsetX" : 759,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 2648,
+    "offsetX" : 836,
+    "bar" : 1,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 2666,
+    "offsetX" : 841,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 2981,
+    "offsetX" : 918,
+    "bar" : 1,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 3000,
+    "offsetX" : 923,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 3315,
+    "offsetX" : 1000,
+    "bar" : 1,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 3333,
+    "offsetX" : 1005,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 3648,
+    "offsetX" : 1082,
+    "bar" : 1,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 3666,
+    "offsetX" : 1087,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 3981,
+    "offsetX" : 1183,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 4000,
+    "offsetX" : 1189,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 4315,
+    "offsetX" : 1266,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 4333,
+    "offsetX" : 1271,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 4648,
+    "offsetX" : 1348,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 4666,
+    "offsetX" : 1353,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 4790,
+    "offsetX" : 1393,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 4833,
+    "offsetX" : 1407,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 4981,
+    "offsetX" : 1454,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 4989,
+    "offsetX" : 1457,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 5000,
+    "offsetX" : 1461,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 5315,
+    "offsetX" : 1538,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 5333,
+    "offsetX" : 1543,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 5648,
+    "offsetX" : 1620,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 5666,
+    "offsetX" : 1625,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 5790,
+    "offsetX" : 1665,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 5833,
+    "offsetX" : 1679,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 5981,
+    "offsetX" : 1726,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 5989,
+    "offsetX" : 1729,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 6000,
+    "offsetX" : 1733,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 948,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 6315,
+    "offsetX" : 1810,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 6333,
+    "offsetX" : 1815,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 6648,
+    "offsetX" : 1892,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 6666,
+    "offsetX" : 1897,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 6948,
+    "offsetX" : 1966,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 6981,
+    "offsetX" : 1974,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 7000,
+    "offsetX" : 1979,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 81,
+      "noteName" : "A5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 7315,
+    "offsetX" : 2056,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 81,
+      "noteName" : "A5",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 7333,
+    "offsetX" : 2061,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 83,
+      "noteName" : "B5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 7648,
+    "offsetX" : 2138,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 83,
+      "noteName" : "B5",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 7666,
+    "offsetX" : 2143,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 84,
+      "noteName" : "C6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 7981,
+    "offsetX" : 2238,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 84,
+      "noteName" : "C6",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 8000,
+    "offsetX" : 2244,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 8315,
+    "offsetX" : 2321,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 8333,
+    "offsetX" : 2326,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 8648,
+    "offsetX" : 2403,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 8666,
+    "offsetX" : 2408,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 8790,
+    "offsetX" : 2448,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 8833,
+    "offsetX" : 2462,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 8981,
+    "offsetX" : 2509,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 8989,
+    "offsetX" : 2512,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 9000,
+    "offsetX" : 2516,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 9315,
+    "offsetX" : 2593,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 9333,
+    "offsetX" : 2598,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 9648,
+    "offsetX" : 2675,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 9666,
+    "offsetX" : 2680,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 9790,
+    "offsetX" : 2720,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 9833,
+    "offsetX" : 2734,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 9981,
+    "offsetX" : 2781,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 9989,
+    "offsetX" : 2784,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 10000,
+    "offsetX" : 2788,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 948,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 10315,
+    "offsetX" : 2865,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 10333,
+    "offsetX" : 2870,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 10648,
+    "offsetX" : 2947,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 10666,
+    "offsetX" : 2952,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 10948,
+    "offsetX" : 3021,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 10981,
+    "offsetX" : 3029,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 11000,
+    "offsetX" : 3034,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 83,
+      "noteName" : "B5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 11315,
+    "offsetX" : 3111,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 83,
+      "noteName" : "B5",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 11333,
+    "offsetX" : 3116,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 84,
+      "noteName" : "C6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 11648,
+    "offsetX" : 3193,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 84,
+      "noteName" : "C6",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 11666,
+    "offsetX" : 3198,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 86,
+      "noteName" : "D6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 11981,
+    "offsetX" : 3293,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 86,
+      "noteName" : "D6",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 12000,
+    "offsetX" : 3299,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 79,
+      "noteName" : "G5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 12315,
+    "offsetX" : 3376,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 12333,
+    "offsetX" : 3381,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 12648,
+    "offsetX" : 3458,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 12666,
+    "offsetX" : 3463,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 12790,
+    "offsetX" : 3503,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 79,
+      "noteName" : "G5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 12833,
+    "offsetX" : 3517,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 78,
+      "noteName" : "FG5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 12981,
+    "offsetX" : 3564,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 12989,
+    "offsetX" : 3567,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 78,
+      "noteName" : "FG5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 13000,
+    "offsetX" : 3571,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 79,
+      "noteName" : "G5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 13315,
+    "offsetX" : 3648,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 13333,
+    "offsetX" : 3653,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 13648,
+    "offsetX" : 3730,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 13666,
+    "offsetX" : 3735,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 13790,
+    "offsetX" : 3775,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 79,
+      "noteName" : "G5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 13833,
+    "offsetX" : 3789,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 78,
+      "noteName" : "FG5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 13981,
+    "offsetX" : 3836,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 13989,
+    "offsetX" : 3839,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 78,
+      "noteName" : "FG5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 14000,
+    "offsetX" : 3843,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 948,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 79,
+      "noteName" : "G5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 14315,
+    "offsetX" : 3920,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 14333,
+    "offsetX" : 3925,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 14648,
+    "offsetX" : 4002,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 14666,
+    "offsetX" : 4007,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 14948,
+    "offsetX" : 4076,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 79,
+      "noteName" : "G5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 14981,
+    "offsetX" : 4084,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 15000,
+    "offsetX" : 4089,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 83,
+      "noteName" : "B5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 15315,
+    "offsetX" : 4166,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 83,
+      "noteName" : "B5",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 15333,
+    "offsetX" : 4171,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 84,
+      "noteName" : "C6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 15648,
+    "offsetX" : 4248,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 84,
+      "noteName" : "C6",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 15666,
+    "offsetX" : 4253,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 86,
+      "noteName" : "D6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "4"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 15981,
+    "offsetX" : 4349,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 86,
+      "noteName" : "D6",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 16000,
+    "offsetX" : 4355,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 88,
+      "noteName" : "E6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 16315,
+    "offsetX" : 4432,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 16333,
+    "offsetX" : 4437,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 16648,
+    "offsetX" : 4514,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 16666,
+    "offsetX" : 4519,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 16790,
+    "offsetX" : 4559,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 88,
+      "noteName" : "E6",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 16833,
+    "offsetX" : 4573,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 87,
+      "noteName" : "DE6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "4"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 16981,
+    "offsetX" : 4620,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 16989,
+    "offsetX" : 4623,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 87,
+      "noteName" : "DE6",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 17000,
+    "offsetX" : 4627,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 88,
+      "noteName" : "E6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 17315,
+    "offsetX" : 4704,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 17333,
+    "offsetX" : 4709,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 17648,
+    "offsetX" : 4786,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 17666,
+    "offsetX" : 4791,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 17790,
+    "offsetX" : 4831,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 88,
+      "noteName" : "E6",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 17833,
+    "offsetX" : 4845,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 87,
+      "noteName" : "DE6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "4"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 17981,
+    "offsetX" : 4892,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 17989,
+    "offsetX" : 4895,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 87,
+      "noteName" : "DE6",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 18000,
+    "offsetX" : 4899,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 1898,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 88,
+      "noteName" : "E6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 18315,
+    "offsetX" : 4976,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 18333,
+    "offsetX" : 4981,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 18648,
+    "offsetX" : 5058,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 18666,
+    "offsetX" : 5063,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 18981,
+    "offsetX" : 5140,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 19000,
+    "offsetX" : 5145,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 19315,
+    "offsetX" : 5222,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 19333,
+    "offsetX" : 5227,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 19648,
+    "offsetX" : 5304,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 19666,
+    "offsetX" : 5309,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 19898,
+    "offsetX" : 5379,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 88,
+      "noteName" : "E6",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 19981,
+    "offsetX" : 5404,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 20000,
+    "offsetX" : 5410,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 20315,
+    "offsetX" : 5487,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 20333,
+    "offsetX" : 5492,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 20648,
+    "offsetX" : 5569,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 20666,
+    "offsetX" : 5574,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 20790,
+    "offsetX" : 5614,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 20833,
+    "offsetX" : 5628,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 20981,
+    "offsetX" : 5675,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 20989,
+    "offsetX" : 5678,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 21000,
+    "offsetX" : 5682,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 21315,
+    "offsetX" : 5759,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 21333,
+    "offsetX" : 5764,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 21648,
+    "offsetX" : 5841,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 21666,
+    "offsetX" : 5846,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 21790,
+    "offsetX" : 5886,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 21833,
+    "offsetX" : 5900,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 21981,
+    "offsetX" : 5947,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 21989,
+    "offsetX" : 5950,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 22000,
+    "offsetX" : 5954,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 948,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 22315,
+    "offsetX" : 6031,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 22333,
+    "offsetX" : 6036,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 22648,
+    "offsetX" : 6113,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 22666,
+    "offsetX" : 6118,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 22948,
+    "offsetX" : 6187,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 22981,
+    "offsetX" : 6195,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 23000,
+    "offsetX" : 6200,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 81,
+      "noteName" : "A5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 23315,
+    "offsetX" : 6277,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 81,
+      "noteName" : "A5",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 23333,
+    "offsetX" : 6282,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 83,
+      "noteName" : "B5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 23648,
+    "offsetX" : 6359,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 83,
+      "noteName" : "B5",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 23666,
+    "offsetX" : 6364,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 84,
+      "noteName" : "C6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 23981,
+    "offsetX" : 6459,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 84,
+      "noteName" : "C6",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 24000,
+    "offsetX" : 6465,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 24315,
+    "offsetX" : 6542,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 24333,
+    "offsetX" : 6547,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 24648,
+    "offsetX" : 6624,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 24666,
+    "offsetX" : 6629,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 24790,
+    "offsetX" : 6669,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 24833,
+    "offsetX" : 6683,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 24981,
+    "offsetX" : 6730,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 24989,
+    "offsetX" : 6733,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 25000,
+    "offsetX" : 6737,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 25315,
+    "offsetX" : 6814,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 25333,
+    "offsetX" : 6819,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 25648,
+    "offsetX" : 6896,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 25666,
+    "offsetX" : 6901,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 25790,
+    "offsetX" : 6941,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 25833,
+    "offsetX" : 6955,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 25981,
+    "offsetX" : 7002,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 25989,
+    "offsetX" : 7005,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 26000,
+    "offsetX" : 7009,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 948,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 26315,
+    "offsetX" : 7086,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 26333,
+    "offsetX" : 7091,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 26648,
+    "offsetX" : 7168,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 26666,
+    "offsetX" : 7173,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 26948,
+    "offsetX" : 7242,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 26981,
+    "offsetX" : 7250,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 27000,
+    "offsetX" : 7255,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 83,
+      "noteName" : "B5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 27315,
+    "offsetX" : 7332,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 83,
+      "noteName" : "B5",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 27333,
+    "offsetX" : 7337,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 84,
+      "noteName" : "C6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 27648,
+    "offsetX" : 7414,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 84,
+      "noteName" : "C6",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 27666,
+    "offsetX" : 7419,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 86,
+      "noteName" : "D6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 27981,
+    "offsetX" : 7514,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 86,
+      "noteName" : "D6",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 28000,
+    "offsetX" : 7520,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 79,
+      "noteName" : "G5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 28315,
+    "offsetX" : 7597,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 28333,
+    "offsetX" : 7602,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 28648,
+    "offsetX" : 7679,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 28666,
+    "offsetX" : 7684,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 28790,
+    "offsetX" : 7724,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 79,
+      "noteName" : "G5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 28833,
+    "offsetX" : 7738,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 78,
+      "noteName" : "FG5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 28981,
+    "offsetX" : 7785,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 28989,
+    "offsetX" : 7788,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 78,
+      "noteName" : "FG5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 29000,
+    "offsetX" : 7792,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 79,
+      "noteName" : "G5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 29315,
+    "offsetX" : 7869,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 29333,
+    "offsetX" : 7874,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 29648,
+    "offsetX" : 7951,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 29666,
+    "offsetX" : 7956,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 29790,
+    "offsetX" : 7996,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 79,
+      "noteName" : "G5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 29833,
+    "offsetX" : 8010,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 78,
+      "noteName" : "FG5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 29981,
+    "offsetX" : 8057,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 29989,
+    "offsetX" : 8060,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 78,
+      "noteName" : "FG5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 30000,
+    "offsetX" : 8064,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 948,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 79,
+      "noteName" : "G5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 30315,
+    "offsetX" : 8141,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 30333,
+    "offsetX" : 8146,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 30648,
+    "offsetX" : 8223,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 30666,
+    "offsetX" : 8228,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 30948,
+    "offsetX" : 8297,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 79,
+      "noteName" : "G5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 30981,
+    "offsetX" : 8305,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 31000,
+    "offsetX" : 8310,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 83,
+      "noteName" : "B5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 31315,
+    "offsetX" : 8387,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 83,
+      "noteName" : "B5",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 31333,
+    "offsetX" : 8392,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 84,
+      "noteName" : "C6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 31648,
+    "offsetX" : 8469,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 84,
+      "noteName" : "C6",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 31666,
+    "offsetX" : 8474,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 86,
+      "noteName" : "D6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "4"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 31981,
+    "offsetX" : 8570,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 86,
+      "noteName" : "D6",
+      "grace" : false
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 32000,
+    "offsetX" : 8576,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 88,
+      "noteName" : "E6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 32315,
+    "offsetX" : 8653,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 32333,
+    "offsetX" : 8658,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 32648,
+    "offsetX" : 8735,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 32666,
+    "offsetX" : 8740,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 32790,
+    "offsetX" : 8780,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 88,
+      "noteName" : "E6",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 32833,
+    "offsetX" : 8794,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 87,
+      "noteName" : "DE6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "4"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 32981,
+    "offsetX" : 8841,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 32989,
+    "offsetX" : 8844,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 87,
+      "noteName" : "DE6",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 33000,
+    "offsetX" : 8848,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 790,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 88,
+      "noteName" : "E6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 33315,
+    "offsetX" : 8925,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 33333,
+    "offsetX" : 8930,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 33648,
+    "offsetX" : 9007,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 33666,
+    "offsetX" : 9012,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 33790,
+    "offsetX" : 9052,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 88,
+      "noteName" : "E6",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 33833,
+    "offsetX" : 9066,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 87,
+      "noteName" : "DE6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "4"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 33981,
+    "offsetX" : 9113,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 33989,
+    "offsetX" : 9116,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 87,
+      "noteName" : "DE6",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 34000,
+    "offsetX" : 9120,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 1898,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 88,
+      "noteName" : "E6",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 34315,
+    "offsetX" : 9197,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 34333,
+    "offsetX" : 9202,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 34648,
+    "offsetX" : 9279,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 34666,
+    "offsetX" : 9284,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 34981,
+    "offsetX" : 9361,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 35000,
+    "offsetX" : 9366,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 35315,
+    "offsetX" : 9443,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 35333,
+    "offsetX" : 9448,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 35648,
+    "offsetX" : 9525,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 35666,
+    "offsetX" : 9530,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 35898,
+    "offsetX" : 9611,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 88,
+      "noteName" : "E6",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 35981,
+    "offsetX" : 9640,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 36000,
+    "offsetX" : 9647,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 36156,
+    "offsetX" : 9697,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 36166,
+    "offsetX" : 9701,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 36315,
+    "offsetX" : 9749,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 36322,
+    "offsetX" : 9751,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 36333,
+    "offsetX" : 9755,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 1106,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 36648,
+    "offsetX" : 9832,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 36666,
+    "offsetX" : 9837,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 36981,
+    "offsetX" : 9914,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 37000,
+    "offsetX" : 9919,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 37315,
+    "offsetX" : 9996,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 37333,
+    "offsetX" : 10001,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 37439,
+    "offsetX" : 10035,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 37500,
+    "offsetX" : 10055,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "4"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 37648,
+    "offsetX" : 10103,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 37656,
+    "offsetX" : 10105,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 37666,
+    "offsetX" : 10109,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 37822,
+    "offsetX" : 10159,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 37833,
+    "offsetX" : 10163,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 37981,
+    "offsetX" : 10210,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 37989,
+    "offsetX" : 10213,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 38000,
+    "offsetX" : 10217,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 38156,
+    "offsetX" : 10267,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 38166,
+    "offsetX" : 10271,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 38315,
+    "offsetX" : 10319,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 38322,
+    "offsetX" : 10321,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 38333,
+    "offsetX" : 10325,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 1581,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 38648,
+    "offsetX" : 10402,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 38666,
+    "offsetX" : 10407,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 38981,
+    "offsetX" : 10484,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 39000,
+    "offsetX" : 10489,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 39315,
+    "offsetX" : 10566,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 39333,
+    "offsetX" : 10571,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 39648,
+    "offsetX" : 10648,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 39666,
+    "offsetX" : 10653,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 39914,
+    "offsetX" : 10727,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 39981,
+    "offsetX" : 10748,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 40000,
+    "offsetX" : 10754,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 40156,
+    "offsetX" : 10804,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 40166,
+    "offsetX" : 10808,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 40315,
+    "offsetX" : 10856,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 40322,
+    "offsetX" : 10858,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 40333,
+    "offsetX" : 10862,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 1106,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 40648,
+    "offsetX" : 10939,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 40666,
+    "offsetX" : 10944,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 40981,
+    "offsetX" : 11021,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 41000,
+    "offsetX" : 11026,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 41315,
+    "offsetX" : 11103,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 41333,
+    "offsetX" : 11108,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 41439,
+    "offsetX" : 11142,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 41500,
+    "offsetX" : 11162,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "4"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 41648,
+    "offsetX" : 11210,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 41656,
+    "offsetX" : 11212,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 41666,
+    "offsetX" : 11216,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 41822,
+    "offsetX" : 11266,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 41833,
+    "offsetX" : 11270,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 41981,
+    "offsetX" : 11317,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 41989,
+    "offsetX" : 11320,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 42000,
+    "offsetX" : 11324,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 42156,
+    "offsetX" : 11374,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 42166,
+    "offsetX" : 11378,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 42315,
+    "offsetX" : 11426,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 42322,
+    "offsetX" : 11428,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 42333,
+    "offsetX" : 11432,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 1581,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 42648,
+    "offsetX" : 11509,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 42666,
+    "offsetX" : 11514,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 42981,
+    "offsetX" : 11591,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 43000,
+    "offsetX" : 11596,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 43315,
+    "offsetX" : 11673,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 43333,
+    "offsetX" : 11678,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 43648,
+    "offsetX" : 11755,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 43666,
+    "offsetX" : 11760,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 43914,
+    "offsetX" : 11834,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 43981,
+    "offsetX" : 11855,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 44000,
+    "offsetX" : 11861,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 44156,
+    "offsetX" : 11911,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 44166,
+    "offsetX" : 11915,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 44315,
+    "offsetX" : 11963,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 44322,
+    "offsetX" : 11965,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 44333,
+    "offsetX" : 11969,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 1106,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 44648,
+    "offsetX" : 12046,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 44666,
+    "offsetX" : 12051,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 44981,
+    "offsetX" : 12128,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 45000,
+    "offsetX" : 12133,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 45315,
+    "offsetX" : 12210,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 45333,
+    "offsetX" : 12215,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 45439,
+    "offsetX" : 12249,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 45500,
+    "offsetX" : 12269,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 45648,
+    "offsetX" : 12317,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 45656,
+    "offsetX" : 12319,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 45666,
+    "offsetX" : 12323,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 45822,
+    "offsetX" : 12373,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 45833,
+    "offsetX" : 12377,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 45981,
+    "offsetX" : 12424,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 45989,
+    "offsetX" : 12427,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 46000,
+    "offsetX" : 12431,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 68,
+      "noteName" : "GA4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 46156,
+    "offsetX" : 12481,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 68,
+      "noteName" : "GA4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 46166,
+    "offsetX" : 12485,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 46315,
+    "offsetX" : 12533,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 46322,
+    "offsetX" : 12535,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 46333,
+    "offsetX" : 12539,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 1423,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "4"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 46648,
+    "offsetX" : 12616,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 46666,
+    "offsetX" : 12621,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 46981,
+    "offsetX" : 12698,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 47000,
+    "offsetX" : 12703,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 47315,
+    "offsetX" : 12780,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 47333,
+    "offsetX" : 12785,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 47648,
+    "offsetX" : 12862,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 47666,
+    "offsetX" : 12867,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 47756,
+    "offsetX" : 12896,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 47833,
+    "offsetX" : 12921,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 47981,
+    "offsetX" : 12986,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 47989,
+    "offsetX" : 12990,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 48000,
+    "offsetX" : 12995,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 1580,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 48315,
+    "offsetX" : 13072,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 48333,
+    "offsetX" : 13077,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 48648,
+    "offsetX" : 13154,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 48666,
+    "offsetX" : 13159,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 48981,
+    "offsetX" : 13236,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 49000,
+    "offsetX" : 13241,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 49315,
+    "offsetX" : 13318,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 49333,
+    "offsetX" : 13323,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 49580,
+    "offsetX" : 13383,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 49648,
+    "offsetX" : 13400,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 49666,
+    "offsetX" : 13405,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 165,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "4"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 49831,
+    "offsetX" : 13444,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 49833,
+    "offsetX" : 13445,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 165,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 49981,
+    "offsetX" : 13482,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 49998,
+    "offsetX" : 13486,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 50000,
+    "offsetX" : 13487,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 1898,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 68,
+      "noteName" : "GA4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 50315,
+    "offsetX" : 13564,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 50333,
+    "offsetX" : 13569,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 50648,
+    "offsetX" : 13646,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 50666,
+    "offsetX" : 13651,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 50981,
+    "offsetX" : 13728,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 51000,
+    "offsetX" : 13733,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 51315,
+    "offsetX" : 13810,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 51333,
+    "offsetX" : 13815,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 51648,
+    "offsetX" : 13892,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 51666,
+    "offsetX" : 13897,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 51898,
+    "offsetX" : 13978,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 68,
+      "noteName" : "GA4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 51981,
+    "offsetX" : 14007,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 52000,
+    "offsetX" : 14014,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 52156,
+    "offsetX" : 14064,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 52166,
+    "offsetX" : 14068,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 52315,
+    "offsetX" : 14116,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 52322,
+    "offsetX" : 14118,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 52333,
+    "offsetX" : 14122,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 1106,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 52648,
+    "offsetX" : 14199,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 52666,
+    "offsetX" : 14204,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 52981,
+    "offsetX" : 14281,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 53000,
+    "offsetX" : 14286,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 53315,
+    "offsetX" : 14363,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 53333,
+    "offsetX" : 14368,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 53439,
+    "offsetX" : 14402,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 53500,
+    "offsetX" : 14422,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "4"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 53648,
+    "offsetX" : 14470,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 53656,
+    "offsetX" : 14472,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 53666,
+    "offsetX" : 14476,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 53822,
+    "offsetX" : 14526,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 53833,
+    "offsetX" : 14530,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 53981,
+    "offsetX" : 14577,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 53989,
+    "offsetX" : 14580,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 54000,
+    "offsetX" : 14584,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 54156,
+    "offsetX" : 14634,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 54166,
+    "offsetX" : 14638,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 54315,
+    "offsetX" : 14686,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 54322,
+    "offsetX" : 14688,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 54333,
+    "offsetX" : 14692,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 1581,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 54648,
+    "offsetX" : 14769,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 54666,
+    "offsetX" : 14774,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 54981,
+    "offsetX" : 14851,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 55000,
+    "offsetX" : 14856,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 55315,
+    "offsetX" : 14933,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 55333,
+    "offsetX" : 14938,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 55648,
+    "offsetX" : 15015,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 55666,
+    "offsetX" : 15020,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 55914,
+    "offsetX" : 15094,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 55981,
+    "offsetX" : 15115,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 56000,
+    "offsetX" : 15121,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 56156,
+    "offsetX" : 15171,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 56166,
+    "offsetX" : 15175,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 56315,
+    "offsetX" : 15223,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 56322,
+    "offsetX" : 15225,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 56333,
+    "offsetX" : 15229,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 1106,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 56648,
+    "offsetX" : 15306,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 56666,
+    "offsetX" : 15311,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 56981,
+    "offsetX" : 15388,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 57000,
+    "offsetX" : 15393,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 57315,
+    "offsetX" : 15470,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 57333,
+    "offsetX" : 15475,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 57439,
+    "offsetX" : 15509,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 57500,
+    "offsetX" : 15529,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "4"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 57648,
+    "offsetX" : 15577,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 57656,
+    "offsetX" : 15579,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 57666,
+    "offsetX" : 15583,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 57822,
+    "offsetX" : 15633,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 57833,
+    "offsetX" : 15637,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 57981,
+    "offsetX" : 15684,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 67,
+      "noteName" : "G4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 57989,
+    "offsetX" : 15687,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 58000,
+    "offsetX" : 15691,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 58156,
+    "offsetX" : 15741,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 58166,
+    "offsetX" : 15745,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 58315,
+    "offsetX" : 15793,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 58322,
+    "offsetX" : 15795,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 58333,
+    "offsetX" : 15799,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 1581,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 58648,
+    "offsetX" : 15876,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 58666,
+    "offsetX" : 15881,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 58981,
+    "offsetX" : 15958,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 59000,
+    "offsetX" : 15963,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 59315,
+    "offsetX" : 16040,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 59333,
+    "offsetX" : 16045,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 59648,
+    "offsetX" : 16122,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 59666,
+    "offsetX" : 16127,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 59914,
+    "offsetX" : 16201,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 59981,
+    "offsetX" : 16222,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 60000,
+    "offsetX" : 16228,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 60156,
+    "offsetX" : 16278,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 60166,
+    "offsetX" : 16282,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 60315,
+    "offsetX" : 16330,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 60322,
+    "offsetX" : 16332,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 60333,
+    "offsetX" : 16336,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 1106,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 60648,
+    "offsetX" : 16413,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 60666,
+    "offsetX" : 16418,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 60981,
+    "offsetX" : 16495,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 61000,
+    "offsetX" : 16500,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 61315,
+    "offsetX" : 16577,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 61333,
+    "offsetX" : 16582,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 61439,
+    "offsetX" : 16616,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 61500,
+    "offsetX" : 16636,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 61648,
+    "offsetX" : 16684,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 62,
+      "noteName" : "D4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 61656,
+    "offsetX" : 16686,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 61666,
+    "offsetX" : 16690,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 61822,
+    "offsetX" : 16740,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 61833,
+    "offsetX" : 16744,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "1"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 61981,
+    "offsetX" : 16791,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 65,
+      "noteName" : "F4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 61989,
+    "offsetX" : 16794,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 62000,
+    "offsetX" : 16798,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 68,
+      "noteName" : "GA4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 62156,
+    "offsetX" : 16848,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 68,
+      "noteName" : "GA4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 62166,
+    "offsetX" : 16852,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 62315,
+    "offsetX" : 16900,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 62322,
+    "offsetX" : 16902,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 62333,
+    "offsetX" : 16906,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 1423,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "4"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 62648,
+    "offsetX" : 16983,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 62666,
+    "offsetX" : 16988,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 62981,
+    "offsetX" : 17065,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 63000,
+    "offsetX" : 17070,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 63315,
+    "offsetX" : 17147,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 63333,
+    "offsetX" : 17152,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 63648,
+    "offsetX" : 17229,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 63666,
+    "offsetX" : 17234,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 63756,
+    "offsetX" : 17263,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 63833,
+    "offsetX" : 17288,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 63981,
+    "offsetX" : 17353,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 63989,
+    "offsetX" : 17357,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 64000,
+    "offsetX" : 17362,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 1580,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 64315,
+    "offsetX" : 17439,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 64333,
+    "offsetX" : 17444,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 64648,
+    "offsetX" : 17521,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 64666,
+    "offsetX" : 17526,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 64981,
+    "offsetX" : 17603,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 65000,
+    "offsetX" : 17608,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 65315,
+    "offsetX" : 17685,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 53,
+      "noteName" : "F3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 65333,
+    "offsetX" : 17690,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 65580,
+    "offsetX" : 17750,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 65648,
+    "offsetX" : 17767,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 65666,
+    "offsetX" : 17772,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 165,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "4"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 65831,
+    "offsetX" : 17811,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 65833,
+    "offsetX" : 17812,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 165,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 65981,
+    "offsetX" : 17849,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 65998,
+    "offsetX" : 17853,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 66000,
+    "offsetX" : 17854,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 1740,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 68,
+      "noteName" : "GA4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "2"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 66315,
+    "offsetX" : 17931,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 66333,
+    "offsetX" : 17936,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 66648,
+    "offsetX" : 18013,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 66666,
+    "offsetX" : 18018,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 66981,
+    "offsetX" : 18095,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 67000,
+    "offsetX" : 18100,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 67315,
+    "offsetX" : 18177,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 67333,
+    "offsetX" : 18182,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 67648,
+    "offsetX" : 18259,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 67666,
+    "offsetX" : 18264,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 67740,
+    "offsetX" : 18287,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 68,
+      "noteName" : "GA4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 67833,
+    "offsetX" : 18318,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 156,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 67981,
+    "offsetX" : 18382,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 59,
+      "noteName" : "B3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 67989,
+    "offsetX" : 18386,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 68000,
+    "offsetX" : 18391,
+    "bar" : 18,
+    "notesOn" : [ {
+      "duration" : 3798,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "fingers" : {
+        "PIANO_RIGHT_HAND" : {
+          "finger" : "3"
+        }
+      },
+      "grace" : false
+    }, {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 68315,
+    "offsetX" : 18468,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 68333,
+    "offsetX" : 18473,
+    "bar" : 18,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 68648,
+    "offsetX" : 18550,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 68666,
+    "offsetX" : 18555,
+    "bar" : 18,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 68981,
+    "offsetX" : 18632,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 69000,
+    "offsetX" : 18637,
+    "bar" : 18,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 69315,
+    "offsetX" : 18714,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 69333,
+    "offsetX" : 18719,
+    "bar" : 18,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 69648,
+    "offsetX" : 18796,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 69666,
+    "offsetX" : 18801,
+    "bar" : 18,
+    "notesOn" : [ {
+      "duration" : 315,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 69981,
+    "offsetX" : 18878,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 70000,
+    "offsetX" : 18883,
+    "bar" : 18,
+    "notesOn" : [ {
+      "duration" : 1898,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "fingers" : {
+        "PIANO_LEFT_HAND" : {
+          "finger" : "5"
+        }
+      },
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 71798,
+    "offsetX" : 19124,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4",
+      "grace" : false
+    } ]
+  }, {
+    "timestamp" : 71898,
+    "offsetX" : 19138,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3",
+      "grace" : false
+    } ]
+  } ]
+}

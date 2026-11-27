@@ -1,0 +1,2115 @@
+{
+  "title" : "Für Elise",
+  "author" : "Ludwig van Beethoven",
+  "pngWidth" : 6844,
+  "pngHeight" : 333,
+  "sheetWidth" : 6844,
+  "sheetHeight" : 333,
+  "playHeadWidth" : 23,
+  "selectionRanges" : [ ],
+  "barOffsets" : [ 27, 266, 609, 927, 1263, 1580, 1923, 2240, 2576, 2894, 3180, 3466, 3753, 4042, 4331, 4674, 4992, 5328, 5645, 5988, 6306, 6641 ],
+  "points" : [ {
+    "timestamp" : 0,
+    "offsetX" : 159,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 353,
+    "offsetX" : 209,
+    "bar" : 1,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 374,
+    "offsetX" : 213,
+    "bar" : 1,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 727,
+    "offsetX" : 282,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 749,
+    "offsetX" : 287,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 1102,
+    "offsetX" : 337,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 1124,
+    "offsetX" : 341,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 1477,
+    "offsetX" : 391,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 1499,
+    "offsetX" : 395,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 1852,
+    "offsetX" : 445,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 1874,
+    "offsetX" : 449,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 2227,
+    "offsetX" : 499,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 2249,
+    "offsetX" : 503,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 2602,
+    "offsetX" : 553,
+    "bar" : 2,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 2624,
+    "offsetX" : 557,
+    "bar" : 2,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 2977,
+    "offsetX" : 625,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 2999,
+    "offsetX" : 630,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 709,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 3708,
+    "offsetX" : 715,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    } ]
+  }, {
+    "timestamp" : 4124,
+    "offsetX" : 766,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    } ]
+  }, {
+    "timestamp" : 4477,
+    "offsetX" : 816,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    } ]
+  }, {
+    "timestamp" : 4499,
+    "offsetX" : 820,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 4852,
+    "offsetX" : 870,
+    "bar" : 3,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 4874,
+    "offsetX" : 874,
+    "bar" : 3,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    } ]
+  }, {
+    "timestamp" : 5133,
+    "offsetX" : 937,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 5227,
+    "offsetX" : 960,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    } ]
+  }, {
+    "timestamp" : 5249,
+    "offsetX" : 966,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 709,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 5958,
+    "offsetX" : 1051,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 6374,
+    "offsetX" : 1102,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 6727,
+    "offsetX" : 1152,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 6749,
+    "offsetX" : 1156,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 68,
+      "noteName" : "GA4"
+    } ]
+  }, {
+    "timestamp" : 7102,
+    "offsetX" : 1206,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 68,
+      "noteName" : "GA4"
+    } ]
+  }, {
+    "timestamp" : 7124,
+    "offsetX" : 1210,
+    "bar" : 4,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 7383,
+    "offsetX" : 1260,
+    "bar" : 4,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 7477,
+    "offsetX" : 1278,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 7499,
+    "offsetX" : 1283,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 709,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 8208,
+    "offsetX" : 1368,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 8624,
+    "offsetX" : 1419,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 8977,
+    "offsetX" : 1469,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 8999,
+    "offsetX" : 1473,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 9352,
+    "offsetX" : 1523,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 9374,
+    "offsetX" : 1527,
+    "bar" : 5,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 9633,
+    "offsetX" : 1578,
+    "bar" : 5,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 9727,
+    "offsetX" : 1596,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 9749,
+    "offsetX" : 1601,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 10102,
+    "offsetX" : 1651,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 10124,
+    "offsetX" : 1655,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 10477,
+    "offsetX" : 1705,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 10499,
+    "offsetX" : 1709,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 10852,
+    "offsetX" : 1759,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 10874,
+    "offsetX" : 1763,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 11227,
+    "offsetX" : 1813,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 11249,
+    "offsetX" : 1817,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 11602,
+    "offsetX" : 1867,
+    "bar" : 6,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 11624,
+    "offsetX" : 1871,
+    "bar" : 6,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 11977,
+    "offsetX" : 1939,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 11999,
+    "offsetX" : 1944,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 709,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 12708,
+    "offsetX" : 2029,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    } ]
+  }, {
+    "timestamp" : 13124,
+    "offsetX" : 2080,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    } ]
+  }, {
+    "timestamp" : 13477,
+    "offsetX" : 2130,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    } ]
+  }, {
+    "timestamp" : 13499,
+    "offsetX" : 2134,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 13852,
+    "offsetX" : 2184,
+    "bar" : 7,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 13874,
+    "offsetX" : 2188,
+    "bar" : 7,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    } ]
+  }, {
+    "timestamp" : 14133,
+    "offsetX" : 2251,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 14227,
+    "offsetX" : 2274,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    } ]
+  }, {
+    "timestamp" : 14249,
+    "offsetX" : 2280,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 709,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 14958,
+    "offsetX" : 2365,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 15374,
+    "offsetX" : 2416,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 15727,
+    "offsetX" : 2466,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 15749,
+    "offsetX" : 2470,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 16102,
+    "offsetX" : 2520,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 16124,
+    "offsetX" : 2524,
+    "bar" : 8,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 16383,
+    "offsetX" : 2574,
+    "bar" : 8,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 16477,
+    "offsetX" : 2592,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 16499,
+    "offsetX" : 2597,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 709,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 17208,
+    "offsetX" : 2682,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    } ]
+  }, {
+    "timestamp" : 17624,
+    "offsetX" : 2733,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 17977,
+    "offsetX" : 2783,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 17999,
+    "offsetX" : 2787,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 18352,
+    "offsetX" : 2837,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 18374,
+    "offsetX" : 2841,
+    "bar" : 9,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 18633,
+    "offsetX" : 2891,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 18727,
+    "offsetX" : 2909,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 18749,
+    "offsetX" : 2914,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 1065,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    } ]
+  }, {
+    "timestamp" : 19814,
+    "offsetX" : 3013,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 19874,
+    "offsetX" : 3019,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 67,
+      "noteName" : "G4"
+    } ]
+  }, {
+    "timestamp" : 20227,
+    "offsetX" : 3069,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 67,
+      "noteName" : "G4"
+    } ]
+  }, {
+    "timestamp" : 20249,
+    "offsetX" : 3073,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5"
+    } ]
+  }, {
+    "timestamp" : 20602,
+    "offsetX" : 3123,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 77,
+      "noteName" : "F5"
+    } ]
+  }, {
+    "timestamp" : 20624,
+    "offsetX" : 3127,
+    "bar" : 10,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 20883,
+    "offsetX" : 3178,
+    "bar" : 10,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    } ]
+  }, {
+    "timestamp" : 20977,
+    "offsetX" : 3196,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 20999,
+    "offsetX" : 3201,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 1065,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    }, {
+      "duration" : 1065,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3"
+    } ]
+  }, {
+    "timestamp" : 22064,
+    "offsetX" : 3300,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    }, {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 22124,
+    "offsetX" : 3306,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 65,
+      "noteName" : "F4"
+    } ]
+  }, {
+    "timestamp" : 22477,
+    "offsetX" : 3356,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 65,
+      "noteName" : "F4"
+    } ]
+  }, {
+    "timestamp" : 22499,
+    "offsetX" : 3360,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 22852,
+    "offsetX" : 3410,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 22874,
+    "offsetX" : 3414,
+    "bar" : 11,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 23133,
+    "offsetX" : 3464,
+    "bar" : 11,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 55,
+      "noteName" : "G3"
+    } ]
+  }, {
+    "timestamp" : 23227,
+    "offsetX" : 3482,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 23249,
+    "offsetX" : 3487,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 1065,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 1065,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    } ]
+  }, {
+    "timestamp" : 24314,
+    "offsetX" : 3586,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 24374,
+    "offsetX" : 3592,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 24727,
+    "offsetX" : 3642,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 24749,
+    "offsetX" : 3646,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 25102,
+    "offsetX" : 3696,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 25124,
+    "offsetX" : 3700,
+    "bar" : 12,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 25383,
+    "offsetX" : 3750,
+    "bar" : 12,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    } ]
+  }, {
+    "timestamp" : 25477,
+    "offsetX" : 3768,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 25499,
+    "offsetX" : 3773,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 709,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    }, {
+      "duration" : 353,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3"
+    } ]
+  }, {
+    "timestamp" : 25852,
+    "offsetX" : 3823,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3"
+    } ]
+  }, {
+    "timestamp" : 25874,
+    "offsetX" : 3827,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3"
+    } ]
+  }, {
+    "timestamp" : 26208,
+    "offsetX" : 3875,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 26227,
+    "offsetX" : 3877,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3"
+    } ]
+  }, {
+    "timestamp" : 26249,
+    "offsetX" : 3881,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 26602,
+    "offsetX" : 3931,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 26624,
+    "offsetX" : 3935,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 26977,
+    "offsetX" : 3985,
+    "bar" : 13,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 26999,
+    "offsetX" : 3989,
+    "bar" : 13,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 27352,
+    "offsetX" : 4058,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 27374,
+    "offsetX" : 4063,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3"
+    } ]
+  }, {
+    "timestamp" : 27727,
+    "offsetX" : 4113,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 52,
+      "noteName" : "E3"
+    } ]
+  }, {
+    "timestamp" : 27749,
+    "offsetX" : 4117,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 28102,
+    "offsetX" : 4167,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 28124,
+    "offsetX" : 4171,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 28477,
+    "offsetX" : 4221,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 28499,
+    "offsetX" : 4225,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 28852,
+    "offsetX" : 4275,
+    "bar" : 14,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 28874,
+    "offsetX" : 4279,
+    "bar" : 14,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 29227,
+    "offsetX" : 4347,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 29249,
+    "offsetX" : 4352,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 29602,
+    "offsetX" : 4402,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 29624,
+    "offsetX" : 4406,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 371,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 29995,
+    "offsetX" : 4459,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 29999,
+    "offsetX" : 4460,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 30352,
+    "offsetX" : 4510,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 30374,
+    "offsetX" : 4514,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 30727,
+    "offsetX" : 4564,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 30749,
+    "offsetX" : 4568,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 31102,
+    "offsetX" : 4618,
+    "bar" : 15,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 31124,
+    "offsetX" : 4622,
+    "bar" : 15,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 31477,
+    "offsetX" : 4690,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 31499,
+    "offsetX" : 4695,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 709,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 32208,
+    "offsetX" : 4780,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    } ]
+  }, {
+    "timestamp" : 32624,
+    "offsetX" : 4831,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    } ]
+  }, {
+    "timestamp" : 32977,
+    "offsetX" : 4881,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    } ]
+  }, {
+    "timestamp" : 32999,
+    "offsetX" : 4885,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 33352,
+    "offsetX" : 4935,
+    "bar" : 16,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 33374,
+    "offsetX" : 4939,
+    "bar" : 16,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    } ]
+  }, {
+    "timestamp" : 33633,
+    "offsetX" : 5002,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 33727,
+    "offsetX" : 5025,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    } ]
+  }, {
+    "timestamp" : 33749,
+    "offsetX" : 5031,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 709,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 34458,
+    "offsetX" : 5116,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 34874,
+    "offsetX" : 5167,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 35227,
+    "offsetX" : 5217,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 35249,
+    "offsetX" : 5221,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 68,
+      "noteName" : "GA4"
+    } ]
+  }, {
+    "timestamp" : 35602,
+    "offsetX" : 5271,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 68,
+      "noteName" : "GA4"
+    } ]
+  }, {
+    "timestamp" : 35624,
+    "offsetX" : 5275,
+    "bar" : 17,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 35883,
+    "offsetX" : 5325,
+    "bar" : 17,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 35977,
+    "offsetX" : 5343,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 35999,
+    "offsetX" : 5348,
+    "bar" : 18,
+    "notesOn" : [ {
+      "duration" : 709,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 36708,
+    "offsetX" : 5433,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 37124,
+    "offsetX" : 5484,
+    "bar" : 18,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 37477,
+    "offsetX" : 5534,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 37499,
+    "offsetX" : 5538,
+    "bar" : 18,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 37852,
+    "offsetX" : 5588,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 37874,
+    "offsetX" : 5592,
+    "bar" : 18,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 38133,
+    "offsetX" : 5643,
+    "bar" : 18,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 38227,
+    "offsetX" : 5661,
+    "bar" : 19,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 38249,
+    "offsetX" : 5666,
+    "bar" : 19,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 38602,
+    "offsetX" : 5716,
+    "bar" : 19,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 38624,
+    "offsetX" : 5720,
+    "bar" : 19,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 38977,
+    "offsetX" : 5770,
+    "bar" : 19,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 75,
+      "noteName" : "DE5"
+    } ]
+  }, {
+    "timestamp" : 38999,
+    "offsetX" : 5774,
+    "bar" : 19,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 39352,
+    "offsetX" : 5824,
+    "bar" : 19,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 76,
+      "noteName" : "E5"
+    } ]
+  }, {
+    "timestamp" : 39374,
+    "offsetX" : 5828,
+    "bar" : 19,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 39727,
+    "offsetX" : 5878,
+    "bar" : 19,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 39749,
+    "offsetX" : 5882,
+    "bar" : 19,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 40102,
+    "offsetX" : 5932,
+    "bar" : 19,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 74,
+      "noteName" : "D5"
+    } ]
+  }, {
+    "timestamp" : 40124,
+    "offsetX" : 5936,
+    "bar" : 19,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 40477,
+    "offsetX" : 6004,
+    "bar" : 20,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 40499,
+    "offsetX" : 6009,
+    "bar" : 20,
+    "notesOn" : [ {
+      "duration" : 709,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 41208,
+    "offsetX" : 6094,
+    "bar" : 20,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    } ]
+  }, {
+    "timestamp" : 41624,
+    "offsetX" : 6145,
+    "bar" : 20,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    } ]
+  }, {
+    "timestamp" : 41977,
+    "offsetX" : 6195,
+    "bar" : 20,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 60,
+      "noteName" : "C4"
+    } ]
+  }, {
+    "timestamp" : 41999,
+    "offsetX" : 6199,
+    "bar" : 20,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 42352,
+    "offsetX" : 6249,
+    "bar" : 20,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 42374,
+    "offsetX" : 6253,
+    "bar" : 20,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    } ]
+  }, {
+    "timestamp" : 42633,
+    "offsetX" : 6316,
+    "bar" : 21,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 42727,
+    "offsetX" : 6339,
+    "bar" : 21,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    } ]
+  }, {
+    "timestamp" : 42749,
+    "offsetX" : 6345,
+    "bar" : 21,
+    "notesOn" : [ {
+      "duration" : 709,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3"
+    }, {
+      "duration" : 2134,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 43458,
+    "offsetX" : 6430,
+    "bar" : 21,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 43874,
+    "offsetX" : 6481,
+    "bar" : 21,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 44227,
+    "offsetX" : 6531,
+    "bar" : 21,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 44249,
+    "offsetX" : 6535,
+    "bar" : 21,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 44602,
+    "offsetX" : 6585,
+    "bar" : 21,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 72,
+      "noteName" : "C5"
+    } ]
+  }, {
+    "timestamp" : 44624,
+    "offsetX" : 6589,
+    "bar" : 21,
+    "notesOn" : [ {
+      "duration" : 353,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 44883,
+    "offsetX" : 6639,
+    "bar" : 21,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 56,
+      "noteName" : "GA3"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 64,
+      "noteName" : "E4"
+    } ]
+  }, {
+    "timestamp" : 44977,
+    "offsetX" : 6657,
+    "bar" : 22,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 71,
+      "noteName" : "B4"
+    } ]
+  }, {
+    "timestamp" : 44999,
+    "offsetX" : 6662,
+    "bar" : 22,
+    "notesOn" : [ {
+      "duration" : 709,
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "duration" : 709,
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 45,
+      "noteName" : "A2"
+    } ]
+  }, {
+    "timestamp" : 45708,
+    "offsetX" : 6835,
+    "bar" : 22,
+    "notesOff" : [ {
+      "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 69,
+      "noteName" : "A4"
+    }, {
+      "noteType" : "LEFT_HAND_BASS",
+      "noteValue" : 45,
+      "noteName" : "A2"
+    } ]
+  } ]
+}
