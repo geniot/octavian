@@ -2,9 +2,9 @@
   "title" : "A Whole New World",
   "author" : "Alan Menken",
   "pngWidth" : 10412,
-  "pngHeight" : 341,
+  "pngHeight" : 340,
   "sheetWidth" : 10412,
-  "sheetHeight" : 341,
+  "sheetHeight" : 340,
   "playHeadWidth" : 23,
   "selectionRanges" : [ ],
   "barOffsets" : [ 27, 727, 1264, 1900, 2438, 3074, 3473, 4070, 4590, 5226, 5823, 6334, 6931, 7567, 8071, 8581, 9040, 9559, 10086 ],
@@ -998,7 +998,7 @@
       "noteValue" : 64,
       "noteName" : "E4"
     }, {
-      "duration" : 1263,
+      "duration" : 1498,
       "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
       "noteName" : "A3"
@@ -1032,21 +1032,21 @@
       "noteName" : "D4"
     } ]
   }, {
-    "timestamp" : 22420,
-    "offsetX" : 5144,
-    "bar" : 9,
-    "notesOff" : [ {
-      "noteType" : "LEFT_HAND_BASS",
-      "noteValue" : 57,
-      "noteName" : "A3"
-    } ]
-  }, {
     "timestamp" : 22421,
     "offsetX" : 5145,
     "bar" : 9,
     "notesOn" : [ {
       "duration" : 1498,
       "noteType" : "RIGHT_HAND_NOTE",
+      "noteValue" : 57,
+      "noteName" : "A3"
+    } ]
+  }, {
+    "timestamp" : 22655,
+    "offsetX" : 5220,
+    "bar" : 9,
+    "notesOff" : [ {
+      "noteType" : "LEFT_HAND_BASS",
       "noteValue" : 57,
       "noteName" : "A3"
     } ]
