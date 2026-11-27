@@ -115,6 +115,24 @@
       "path": "piano/1/no_woman_no_cry"
     },
     {
+      "title": "Raider's March",
+      "author": "John Williams",
+      "instrument": "piano",
+      "path": "piano/1/raiders_march"
+    },
+    {
+      "title": "Requiem for a Dream",
+      "author": "Clint Mansell",
+      "instrument": "piano",
+      "path": "piano/1/requiem_for_a_dream"
+    },
+    {
+      "title": "Rondo alla turca",
+      "author": "Wolfgang Amadeus Mozart",
+      "instrument": "piano",
+      "path": "piano/1/rondo_alla_turca"
+    },
+    {
       "title": "Scarborough Fair",
       "author": "English Traditional",
       "instrument": "piano",
