@@ -200,13 +200,18 @@ export class ScoreRange extends DestroyableComponent {
     let sheetWidth = this.tuneService.tuneModel.value.sheetWidth;
     let ratio = newWidth / sheetWidth;
     let measureWidth = this.toOffset - this.fromOffset;
+    let w = measureWidth * ratio - this.padding * 2;
+    let h = newHeight - this.padding * 2;
+    if (w < 2) {
+      this.padding = 0;
+    }
 
     this.measureRect.strokeWidth(0.5);
     this.measureRect.cornerRadius(7);
     this.measureRect.x(this.fromOffset * ratio);
     this.measureRect.y(this.padding);
-    this.measureRect.width(measureWidth * ratio - this.padding * 2);
-    this.measureRect.height(newHeight - this.padding * 2);
+    this.measureRect.width(w);
+    this.measureRect.height(h);
 
     this.countText.x(this.fromOffset * ratio + (measureWidth * ratio) / 2 - this.countText.width() / 2 - this.padding);
     this.countText.y(newHeight / 1.8 - this.countText.height() / 2);

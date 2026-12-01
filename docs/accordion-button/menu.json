@@ -1,6 +1,12 @@
 {
   "menuItems": [
     {
+      "title": "A Birch Tree",
+      "author": "E. Dreisen",
+      "instrument": "button accordion",
+      "path": "accordion-button/1/a_birch_tree"
+    },
+    {
       "title": "The Green Grasshopper",
       "author": "Vladimir Shainsky",
       "instrument": "button accordion",
